@@ -50,6 +50,8 @@ class FakeIMAP:
         self.seen = []
         self.logged_out = False
         self.uid_supported = True
+        self.uid_search_args = []
+        self.search_args = []
     def login(self, email, password):
         self.login_values = (email, password)
     def select(self, folder):
@@ -57,6 +59,7 @@ class FakeIMAP:
     def uid(self, command, *args):
         command = command.upper()
         if command == "SEARCH":
+            self.uid_search_args.append(args)
             values = b" ".join(str(index + 101).encode() for index in range(len(self.messages)))
             return "OK", [values]
         if command == "FETCH":
@@ -67,6 +70,7 @@ class FakeIMAP:
             return "OK", []
         return "BAD", []
     def search(self, *_):
+        self.search_args.append(_)
         values = b" ".join(str(index + 1).encode() for index in range(len(self.messages)))
         return "OK", [values]
     def fetch(self, number, _):
@@ -109,6 +113,29 @@ class BounceTrackingTests(unittest.TestCase):
 
         self.assertEqual(extract_original_message_id_details(message), ("", ""))
 
+    def test_extracts_original_message_id_from_dsn_body(self):
+        message = EmailMessage()
+        message["From"] = "Mail Delivery Subsystem <mailer-daemon@example.com>"
+        message["Subject"] = "Delivery Status Notification (Failure)"
+        message["Message-ID"] = "<bounce-message@example.com>"
+        message.set_content(
+            "Delivery failed.\n"
+            "Original-Message-ID: <original-from-body@example.com>\n"
+            "Diagnostic-Code: smtp; 550 5.1.1 User unknown"
+        )
+
+        self.assertEqual(extract_original_message_id_details(message), ("<original-from-body@example.com>", "body:Original-Message-ID"))
+
+    def test_extracts_original_message_id_from_x_failed_message_id_header(self):
+        message = EmailMessage()
+        message["From"] = "postmaster@example.com"
+        message["Subject"] = "Failure Notice"
+        message["Message-ID"] = "<bounce-message@example.com>"
+        message["X-Failed-Message-ID"] = "<original-from-x-failed@example.com>"
+        message.set_content("Delivery failed.")
+
+        self.assertEqual(extract_original_message_id_details(message), ("<original-from-x-failed@example.com>", "X-Failed-Message-ID"))
+
     def test_registers_bounce_and_marks_seen_after_success(self):
         with tempfile.TemporaryDirectory() as temp:
             posts = []
@@ -125,6 +152,7 @@ class BounceTrackingTests(unittest.TestCase):
 
             self.assertEqual(result["detected"], 1)
             self.assertEqual(result["registered"], 1)
+            self.assertIn("ALL", client.uid_search_args[0])
             self.assertEqual(posts, [("https://server.test/api/tracking/register-bounce", {"message_id": "<original-send@example.com>", "bounce_reason": "550 5.1.1 User unknown"})])
             self.assertEqual(client.seen, [b"101"])
             self.assertTrue((Path(temp) / "processed.json").exists())

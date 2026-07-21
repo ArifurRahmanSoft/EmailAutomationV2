@@ -13,5 +13,6 @@
   "tracking_last_sync_time": "",
   "FullSynchronizationDebug": true,
   "bounce_check_enabled": false,
-  "bounce_check_interval_minutes": 30
+  "bounce_check_interval_minutes": 30,
+  "manual_excel_file": "F:/CODEX/Email_Automation_V2/PowerSoft/PowerSoftmail_automation_v2.xlsx"
 }

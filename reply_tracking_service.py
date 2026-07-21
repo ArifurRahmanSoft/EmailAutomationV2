@@ -8,6 +8,8 @@ from email.utils import parseaddr, parsedate_to_datetime
 from pathlib import Path
 from urllib.request import Request, urlopen
 
+from bounce_tracking_service import bounce_classification_reason
+
 
 REGISTER_REPLY_ENDPOINT = "/api/tracking/register-reply"
 MESSAGE_ID_PATTERN = re.compile(r"<[^<>]+>")
@@ -150,6 +152,24 @@ class ReplyTrackingService:
                     message_id = str(message.get("Message-ID") or "")
                     in_reply_to = str(message.get("In-Reply-To") or "")
                     references = str(message.get("References") or "")
+                    bounce_reason_for_classification = bounce_classification_reason(message)
+                    if bounce_reason_for_classification:
+                        skipped += 1
+                        self._log(
+                            "Unread Email Inspected",
+                            uid=message_number.decode(errors="replace") if isinstance(message_number, bytes) else str(message_number),
+                            subject=message_subject,
+                            from_email=message_sender,
+                            content_type=message.get_content_type(),
+                            message_id=message_id,
+                            in_reply_to=in_reply_to,
+                            references=references,
+                            classification="Bounce",
+                            reason="DSN detected",
+                            classification_reason=bounce_reason_for_classification,
+                            api_called=False,
+                        )
+                        continue
                     original_message_id = extract_original_message_id(message)
                     self._log(
                         "Unread Email Inspected",

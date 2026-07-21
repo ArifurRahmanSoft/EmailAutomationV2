@@ -11,9 +11,37 @@ from urllib.request import Request, urlopen
 
 REGISTER_BOUNCE_ENDPOINT = "/api/tracking/register-bounce"
 BOUNCE_SENDERS = ("mail delivery subsystem", "mailer-daemon", "mailer daemon", "postmaster")
-BOUNCE_SUBJECT_WORDS = ("undeliver", "delivery status notification", "delivery failure", "mail delivery failed", "returned mail")
+BOUNCE_SUBJECT_WORDS = (
+    "undeliver",
+    "delivery status notification",
+    "delivery failure",
+    "mail delivery failed",
+    "returned mail",
+    "address not found",
+    "delivery has failed",
+    "failure notice",
+)
+BOUNCE_CONTENT_TYPES = ("multipart/report", "message/delivery-status")
 MESSAGE_ID_PATTERN = re.compile(r"<[^<>]+>")
-ORIGINAL_MESSAGE_ID_HEADERS = ("In-Reply-To", "References", "Original-Message-ID", "X-Original-Message-ID")
+ORIGINAL_MESSAGE_ID_HEADERS = (
+    "In-Reply-To",
+    "References",
+    "Original-Message-ID",
+    "X-Original-Message-ID",
+    "X-Failed-Message-ID",
+)
+BODY_MESSAGE_ID_HEADERS = (
+    "Original-Message-ID",
+    "Original-Message-Id",
+    "X-Original-Message-ID",
+    "X-Original-Message-Id",
+    "X-Failed-Message-ID",
+    "X-Failed-Message-Id",
+    "In-Reply-To",
+    "References",
+    "Message-ID",
+    "Message-Id",
+)
 
 
 def decode_text(value):
@@ -36,20 +64,38 @@ def message_text(message):
 
 
 def is_bounce_message(message):
+    return bool(bounce_classification_reason(message))
+
+
+def bounce_classification_reason(message):
     sender = decode_text(message.get("From")).casefold()
     subject = decode_text(message.get("Subject")).casefold()
-    has_delivery_status = any(part.get_content_type() == "message/delivery-status" for part in message.walk())
-    return has_delivery_status or any(value in sender for value in BOUNCE_SENDERS) or any(value in subject for value in BOUNCE_SUBJECT_WORDS)
+    content_type = str(message.get_content_type() or "").casefold()
+    if any(value in sender for value in BOUNCE_SENDERS):
+        return "DSN detected: bounce sender"
+    if any(value in subject for value in BOUNCE_SUBJECT_WORDS):
+        return "DSN detected: bounce subject"
+    if any(value in content_type for value in BOUNCE_CONTENT_TYPES):
+        return "DSN detected: bounce content type"
+    if any(any(value in str(part.get_content_type() or "").casefold() for value in BOUNCE_CONTENT_TYPES) for part in message.walk()):
+        return "DSN detected: delivery-status MIME part"
+    return ""
 
 
-def first_message_id(value, prefer_last=False):
+def first_message_id(value, prefer_last=False, excluded=None):
+    excluded = {str(item).strip().casefold() for item in (excluded or []) if item}
     matches = MESSAGE_ID_PATTERN.findall(str(value or ""))
     if not matches:
         return ""
-    return matches[-1 if prefer_last else 0].strip()
+    ordered = reversed(matches) if prefer_last else matches
+    for match in ordered:
+        candidate = match.strip()
+        if candidate.casefold() not in excluded:
+            return candidate
+    return ""
 
 
-def message_id_from_embedded_message(part):
+def message_id_from_embedded_message(part, excluded=None):
     payload = part.get_payload()
     nested_messages = payload if isinstance(payload, list) else []
     if not nested_messages:
@@ -61,24 +107,96 @@ def message_id_from_embedded_message(part):
             nested_messages = [email.message_from_bytes(raw_payload, policy=policy.default)]
     for nested in nested_messages:
         value = nested.get("Message-ID")
-        message_id = first_message_id(value)
+        message_id = first_message_id(value, excluded=excluded)
         if message_id:
             return message_id
     return ""
 
 
+def message_id_from_delivery_status(message, excluded=None):
+    for part in message.walk():
+        if part.get_content_type() != "message/delivery-status":
+            continue
+        payload = part.get_payload()
+        blocks = payload if isinstance(payload, list) else [part]
+        for block in blocks:
+            for header in BODY_MESSAGE_ID_HEADERS:
+                value = block.get(header)
+                message_id = first_message_id(value, prefer_last=(header == "References"), excluded=excluded)
+                if message_id:
+                    return message_id, f"message/delivery-status:{header}"
+    return "", ""
+
+
+def message_id_from_body(message, excluded=None):
+    text = message_text(message)
+    for header in BODY_MESSAGE_ID_HEADERS:
+        pattern = rf"(?im)^\s*{re.escape(header)}\s*:\s*(.+)$"
+        matches = re.findall(pattern, text)
+        if not matches:
+            continue
+        values = reversed(matches) if header == "References" else matches
+        for value in values:
+            message_id = first_message_id(value, prefer_last=(header == "References"), excluded=excluded)
+            if message_id:
+                return message_id, f"body:{header}"
+    return "", ""
+
+
+def discovered_message_ids(message):
+    values = []
+    for header, value in message.items():
+        for match in MESSAGE_ID_PATTERN.findall(str(value or "")):
+            values.append({"source": f"header:{header}", "message_id": match})
+    for index, part in enumerate(message.walk()):
+        for header, value in part.items():
+            for match in MESSAGE_ID_PATTERN.findall(str(value or "")):
+                values.append({"source": f"part:{index}:{part.get_content_type()}:{header}", "message_id": match})
+        if part.get_content_type() == "text/plain":
+            try:
+                text = part.get_content()
+            except Exception:
+                payload = part.get_payload(decode=True) or b""
+                text = payload.decode(part.get_content_charset() or "utf-8", errors="replace")
+            for match in MESSAGE_ID_PATTERN.findall(text):
+                values.append({"source": f"part:{index}:{part.get_content_type()}:body", "message_id": match})
+    return values
+
+
+def mime_structure(message):
+    structure = []
+    for index, part in enumerate(message.walk()):
+        structure.append(
+            {
+                "index": index,
+                "content_type": part.get_content_type(),
+                "content_disposition": str(part.get_content_disposition() or ""),
+                "headers": [name for name, _ in part.items()],
+            }
+        )
+    return structure
+
+
 def extract_original_message_id_details(message):
+    bounce_message_id = first_message_id(message.get("Message-ID"))
+    excluded = {bounce_message_id} if bounce_message_id else set()
     for part in message.walk():
         if part.get_content_type() != "message/rfc822":
             continue
-        message_id = message_id_from_embedded_message(part)
+        message_id = message_id_from_embedded_message(part, excluded=excluded)
         if message_id:
             return message_id, "message/rfc822"
     for header in ORIGINAL_MESSAGE_ID_HEADERS:
         value = message.get(header)
-        message_id = first_message_id(value, prefer_last=(header == "References"))
+        message_id = first_message_id(value, prefer_last=(header == "References"), excluded=excluded)
         if message_id:
             return message_id, header
+    message_id, source = message_id_from_delivery_status(message, excluded=excluded)
+    if message_id:
+        return message_id, source
+    message_id, source = message_id_from_body(message, excluded=excluded)
+    if message_id:
+        return message_id, source
     return "", ""
 
 
@@ -175,26 +293,27 @@ class BounceTrackingService:
     def _recent_search_date(self):
         return (self.now() - timedelta(days=14)).strftime("%d-%b-%Y")
 
-    def _search_recent_unread(self, client):
-        since = self._recent_search_date()
-        criteria = ["UNSEEN", "SINCE", since]
+    def _search_recent_messages(self, client, limit=100):
+        criteria = ["ALL"]
         self._log("IMAP Search Criteria", criteria=criteria, mode="UID SEARCH")
         try:
-            status, data = client.uid("SEARCH", None, "UNSEEN", "SINCE", since)
+            status, data = client.uid("SEARCH", None, "ALL")
             self._log("Raw IMAP SEARCH Response", mode="UID SEARCH", status=status, raw_response=[item.decode(errors="replace") if isinstance(item, bytes) else str(item) for item in (data or [])])
             if status == "OK":
-                identifiers = data[0].split() if data and data[0] else []
-                self._log("Unread Email Count", count=len(identifiers))
+                all_identifiers = data[0].split() if data and data[0] else []
+                identifiers = all_identifiers[-limit:]
+                self._log("Recent Email Count", count=len(identifiers), total_found=len(all_identifiers), newest_limit=limit)
                 return True, identifiers
         except Exception:
             self._log("Errors", error="UID SEARCH failed; falling back to SEARCH", exception=True)
         self._log("IMAP Search Criteria", criteria=criteria, mode="SEARCH")
-        status, data = client.search(None, "UNSEEN", "SINCE", since)
+        status, data = client.search(None, "ALL")
         self._log("Raw IMAP SEARCH Response", mode="SEARCH", status=status, raw_response=[item.decode(errors="replace") if isinstance(item, bytes) else str(item) for item in (data or [])])
         if status != "OK":
-            raise RuntimeError("Unable to search recent unread IMAP messages")
-        identifiers = data[0].split() if data and data[0] else []
-        self._log("Unread Email Count", count=len(identifiers))
+            raise RuntimeError("Unable to search recent IMAP messages")
+        all_identifiers = data[0].split() if data and data[0] else []
+        identifiers = all_identifiers[-limit:]
+        self._log("Recent Email Count", count=len(identifiers), total_found=len(all_identifiers), newest_limit=limit)
         return False, identifiers
 
     def _fetch_message(self, client, use_uid, identifier):
@@ -242,7 +361,7 @@ class BounceTrackingService:
             if status != "OK":
                 raise RuntimeError("Unable to select IMAP inbox")
             self._log("Mailbox Selected", mailbox="INBOX", status=status)
-            use_uid, identifiers = self._search_recent_unread(client)
+            use_uid, identifiers = self._search_recent_messages(client)
             for identifier in identifiers:
                 identifier_text = identifier.decode() if isinstance(identifier, bytes) else str(identifier)
                 duplicate_key = f"uid:{identifier_text}" if use_uid else ""
@@ -255,7 +374,7 @@ class BounceTrackingService:
                     raw = self._fetch_message(client, use_uid, identifier)
                     if not raw:
                         skipped += 1
-                        self._log("Unread Email Fetch Empty", identifier=identifier_text)
+                        self._log("Recent Email Fetch Empty", identifier=identifier_text)
                         continue
                     message = email.message_from_bytes(raw, policy=policy.default)
                     message_header_id = str(message.get("Message-ID") or "")
@@ -264,9 +383,10 @@ class BounceTrackingService:
                     message_in_reply_to = str(message.get("In-Reply-To") or "")
                     message_references = str(message.get("References") or "")
                     message_content_type = message.get_content_type()
-                    classified_as_bounce = is_bounce_message(message)
+                    bounce_reason_for_classification = bounce_classification_reason(message)
+                    classified_as_bounce = bool(bounce_reason_for_classification)
                     self._log(
-                        "Unread Email Inspected",
+                        "Recent Email Inspected",
                         uid=identifier_text,
                         identifier=identifier_text,
                         subject=message_subject,
@@ -277,6 +397,7 @@ class BounceTrackingService:
                         in_reply_to=message_in_reply_to,
                         references=message_references,
                         classification="Bounce" if classified_as_bounce else "Neither",
+                        classification_reason=bounce_reason_for_classification or "",
                         classified_as_bounce=classified_as_bounce,
                         bounce_email_message_id=message_header_id,
                     )
@@ -304,7 +425,11 @@ class BounceTrackingService:
                     self._log(
                         "Bounce Message-ID Extraction",
                         identifier=identifier_text,
+                        sender=message_sender,
+                        subject=message_subject,
+                        content_type=message_content_type,
                         bounce_email_message_id=message_header_id,
+                        extraction_method=extraction_source,
                         original_message_id=original_message_id,
                         extraction_source=extraction_source,
                         bounce_reason=bounce_reason,
@@ -314,12 +439,17 @@ class BounceTrackingService:
                         self._log(
                             "Warning",
                             warning="Original Message-ID not found",
-                            reason="No Message-ID found in embedded message/rfc822 or allowed original-message headers.",
+                            reason="No non-bounce Message-ID found in message/rfc822, References, In-Reply-To, DSN body, original-message headers, X-Failed-Message-ID, or delivery-status fields.",
                             uid=identifier_text,
                             identifier=identifier_text,
+                            sender=message_sender,
+                            subject=message_subject,
+                            content_type=message_content_type,
                             bounce_email_message_id=message_header_id,
                             extracted_original_message_id=original_message_id,
                             extraction_source=extraction_source,
+                            mime_structure=mime_structure(message),
+                            discovered_message_ids=discovered_message_ids(message),
                             api_called=False,
                         )
                         continue

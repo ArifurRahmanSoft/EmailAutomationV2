@@ -1,4 +1,4 @@
-import json
+﻿import json
 import time
 from datetime import datetime, timezone
 from pathlib import Path
@@ -29,6 +29,14 @@ TRACKING_COLUMNS = (
 DOWNLOAD_COLUMNS = ("DownloadCount", "FirstDownload", "LastDownload")
 BOUNCE_COLUMNS = ("is_bounce", "bounce_time", "bounce_reason")
 MARK_SYNCHRONIZED_ENDPOINT = "/api/tracking/mark-synchronized"
+
+
+def is_truthy_bounce(value):
+    if isinstance(value, bool):
+        return value
+    if isinstance(value, (int, float)):
+        return value == 1
+    return str(value or "").strip().casefold() in {"yes", "true", "1", "y"}
 
 
 class TrackingSynchronizationService:
@@ -218,9 +226,9 @@ class TrackingSynchronizationService:
                             workbook_download_rows_updated.add(row)
                         if has_bounce_data:
                             workbook_bounce_rows_updated.add(row)
-                            if status_column:
+                            if status_column and is_truthy_bounce(values.get("isbounce")):
                                 worksheet.cell(row, status_column, "Bounce")
-                            self._log("Excel Updated", excel_file_path=str(workbook_path), tracking_id=str(tracking_id or "").strip(), row=row, status="Bounce")
+                                self._log("Excel Updated", excel_file_path=str(workbook_path), tracking_id=str(tracking_id or "").strip(), row=row, status="Bounce")
                         workbook_updated_rows.add(row)
                         workbook_updated_tracking_ids.append(str(tracking_id or "").strip())
 

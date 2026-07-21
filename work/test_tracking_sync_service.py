@@ -269,6 +269,31 @@ class TrackingSynchronizationTests(unittest.TestCase):
             self.assertEqual(result["bounce_records_received"], 1)
             self.assertEqual(result["bounce_rows_updated"], 1)
 
+    def test_non_bounce_tracking_record_keeps_existing_status(self):
+        with tempfile.TemporaryDirectory() as temp:
+            path = self.workbook_named(temp, "not-bounce.xlsx", [["ok@example.com", "Sent", "not-bounce-track", "keep"]])
+            payload = [
+                {
+                    "excel_file_path": str(path),
+                    "tracking_id": "not-bounce-track",
+                    "is_bounce": False,
+                    "bounce_time": "",
+                    "bounce_reason": "",
+                }
+            ]
+            service = TrackingSynchronizationService("https://server.test", None, Path(temp) / "logs", lambda _: payload, lambda *_: {})
+
+            result = service.sync("")
+
+            workbook = load_workbook(path, data_only=True); worksheet = workbook.active
+            headers = {str(cell.value): index for index, cell in enumerate(worksheet[1], 1)}
+            self.assertEqual(worksheet.cell(2, headers["Status"]).value, "Sent")
+            self.assertEqual(worksheet.cell(2, headers["is_bounce"]).value, False)
+            self.assertEqual(worksheet.cell(2, headers["Unrelated"]).value, "keep")
+            workbook.close()
+            self.assertEqual(result["bounce_records_received"], 1)
+            self.assertEqual(result["bounce_rows_updated"], 1)
+
     def test_schedule_due_supports_first_run_interval_and_restart_catchup(self):
         now = datetime(2026, 6, 30, 12, 0, tzinfo=timezone.utc)
         self.assertTrue(synchronization_is_due(True, 5, "", now))

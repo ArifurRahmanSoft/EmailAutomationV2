@@ -1,0 +1,625 @@
+{"timestamp": "2026-07-20T04:58:47.609913+00:00", "event": "Workbook scanned", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmp714xs6np\\first.xlsx", "pending": 1, "failed": 1}
+{"timestamp": "2026-07-20T04:58:47.615637+00:00", "event": "Workbook scanned", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmp714xs6np\\second.xlsx", "pending": 2, "failed": 1}
+{"timestamp": "2026-07-20T04:58:47.616824+00:00", "event": "Final dashboard totals", "pending": 3, "failed": 2, "workbook_count": 2}
+{"timestamp": "2026-07-20T04:58:47.631851+00:00", "event": "Workbook scanned", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmp4i3fiba0\\one.xlsx", "pending": 2, "failed": 1}
+{"timestamp": "2026-07-20T04:58:47.633141+00:00", "event": "Final dashboard totals", "pending": 2, "failed": 1, "workbook_count": 1}
+{"timestamp": "2026-07-20T04:58:47.647913+00:00", "event": "Workbook skipped", "schedule": "Duplicate", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmp6dm4kh7k\\active.xlsx", "reason": "Duplicate workbook path"}
+{"timestamp": "2026-07-20T04:58:47.648986+00:00", "event": "Workbook skipped", "schedule": "Disabled", "reason": "Schedule disabled"}
+{"timestamp": "2026-07-20T04:58:47.650316+00:00", "event": "Workbook skipped", "schedule": "Empty", "reason": "Empty workbook path"}
+{"timestamp": "2026-07-20T04:58:47.651918+00:00", "event": "Workbook skipped", "schedule": "Duplicate", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmp6dm4kh7k\\active.xlsx", "reason": "Duplicate workbook path"}
+{"timestamp": "2026-07-20T04:58:47.652974+00:00", "event": "Workbook skipped", "schedule": "Disabled", "reason": "Schedule disabled"}
+{"timestamp": "2026-07-20T04:58:47.654260+00:00", "event": "Workbook skipped", "schedule": "Empty", "reason": "Empty workbook path"}
+{"timestamp": "2026-07-20T04:58:47.659251+00:00", "event": "Workbook scanned", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmp6dm4kh7k\\active.xlsx", "pending": 1, "failed": 1}
+{"timestamp": "2026-07-20T04:58:47.660391+00:00", "event": "Workbook missing", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmp6dm4kh7k\\missing.xlsx"}
+{"timestamp": "2026-07-20T04:58:47.661454+00:00", "event": "Final dashboard totals", "pending": 1, "failed": 1, "workbook_count": 2}
+{"timestamp": "2026-07-20T04:59:01.518448+00:00", "event": "Workbook scanned", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmpg0wv39c5\\first.xlsx", "pending": 1, "failed": 1}
+{"timestamp": "2026-07-20T04:59:01.523793+00:00", "event": "Workbook scanned", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmpg0wv39c5\\second.xlsx", "pending": 2, "failed": 1}
+{"timestamp": "2026-07-20T04:59:01.525222+00:00", "event": "Final dashboard totals", "pending": 3, "failed": 2, "workbook_count": 2}
+{"timestamp": "2026-07-20T04:59:01.540047+00:00", "event": "Workbook scanned", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmpfprqff89\\one.xlsx", "pending": 2, "failed": 1}
+{"timestamp": "2026-07-20T04:59:01.541167+00:00", "event": "Final dashboard totals", "pending": 2, "failed": 1, "workbook_count": 1}
+{"timestamp": "2026-07-20T04:59:01.555735+00:00", "event": "Workbook skipped", "schedule": "Duplicate", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmpfawv29dj\\active.xlsx", "reason": "Duplicate workbook path"}
+{"timestamp": "2026-07-20T04:59:01.556793+00:00", "event": "Workbook skipped", "schedule": "Disabled", "reason": "Schedule disabled"}
+{"timestamp": "2026-07-20T04:59:01.558175+00:00", "event": "Workbook missing", "schedule": "Missing", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmpfawv29dj\\missing.xlsx"}
+{"timestamp": "2026-07-20T04:59:01.559225+00:00", "event": "Workbook skipped", "schedule": "Empty", "reason": "Empty workbook path"}
+{"timestamp": "2026-07-20T04:59:01.560671+00:00", "event": "Workbook skipped", "schedule": "Duplicate", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmpfawv29dj\\active.xlsx", "reason": "Duplicate workbook path"}
+{"timestamp": "2026-07-20T04:59:01.561696+00:00", "event": "Workbook skipped", "schedule": "Disabled", "reason": "Schedule disabled"}
+{"timestamp": "2026-07-20T04:59:01.563037+00:00", "event": "Workbook missing", "schedule": "Missing", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmpfawv29dj\\missing.xlsx"}
+{"timestamp": "2026-07-20T04:59:01.564057+00:00", "event": "Workbook skipped", "schedule": "Empty", "reason": "Empty workbook path"}
+{"timestamp": "2026-07-20T04:59:01.569037+00:00", "event": "Workbook scanned", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmpfawv29dj\\active.xlsx", "pending": 1, "failed": 1}
+{"timestamp": "2026-07-20T04:59:01.570112+00:00", "event": "Final dashboard totals", "pending": 1, "failed": 1, "workbook_count": 1}
+{"timestamp": "2026-07-20T04:59:19.230748+00:00", "event": "Workbook scanned", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmpzxkmu8t7\\first.xlsx", "pending": 1, "failed": 1}
+{"timestamp": "2026-07-20T04:59:19.236271+00:00", "event": "Workbook scanned", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmpzxkmu8t7\\second.xlsx", "pending": 2, "failed": 1}
+{"timestamp": "2026-07-20T04:59:19.237447+00:00", "event": "Final dashboard totals", "pending": 3, "failed": 2, "workbook_count": 2}
+{"timestamp": "2026-07-20T04:59:19.251014+00:00", "event": "Workbook scanned", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmpl2144c9p\\one.xlsx", "pending": 2, "failed": 1}
+{"timestamp": "2026-07-20T04:59:19.252222+00:00", "event": "Final dashboard totals", "pending": 2, "failed": 1, "workbook_count": 1}
+{"timestamp": "2026-07-20T04:59:19.267147+00:00", "event": "Workbook skipped", "schedule": "Duplicate", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmplb_upzc4\\active.xlsx", "reason": "Duplicate workbook path"}
+{"timestamp": "2026-07-20T04:59:19.268331+00:00", "event": "Workbook skipped", "schedule": "Disabled", "reason": "Schedule disabled"}
+{"timestamp": "2026-07-20T04:59:19.269824+00:00", "event": "Workbook missing", "schedule": "Missing", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmplb_upzc4\\missing.xlsx"}
+{"timestamp": "2026-07-20T04:59:19.271064+00:00", "event": "Workbook skipped", "schedule": "Empty", "reason": "Empty workbook path"}
+{"timestamp": "2026-07-20T04:59:19.272795+00:00", "event": "Workbook skipped", "schedule": "Duplicate", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmplb_upzc4\\active.xlsx", "reason": "Duplicate workbook path"}
+{"timestamp": "2026-07-20T04:59:19.274100+00:00", "event": "Workbook skipped", "schedule": "Disabled", "reason": "Schedule disabled"}
+{"timestamp": "2026-07-20T04:59:19.276098+00:00", "event": "Workbook missing", "schedule": "Missing", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmplb_upzc4\\missing.xlsx"}
+{"timestamp": "2026-07-20T04:59:19.277573+00:00", "event": "Workbook skipped", "schedule": "Empty", "reason": "Empty workbook path"}
+{"timestamp": "2026-07-20T04:59:19.283172+00:00", "event": "Workbook scanned", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmplb_upzc4\\active.xlsx", "pending": 1, "failed": 1}
+{"timestamp": "2026-07-20T04:59:19.284416+00:00", "event": "Final dashboard totals", "pending": 1, "failed": 1, "workbook_count": 1}
+{"timestamp": "2026-07-20T05:05:26.079939+00:00", "event": "Workbook missing", "schedule": "test", "workbook": "F:\\CODEX\\Email_Automation_V2\\mail_automation_v2.xlsx"}
+{"timestamp": "2026-07-20T05:05:26.081099+00:00", "event": "Final dashboard totals", "pending": 0, "failed": 0, "workbook_count": 0}
+{"timestamp": "2026-07-20T05:08:03.671968+00:00", "event": "Workbook missing", "schedule": "test", "workbook": "F:\\CODEX\\Email_Automation_V2\\mail_automation_v2.xlsx"}
+{"timestamp": "2026-07-20T05:08:03.683676+00:00", "event": "Workbook scanned", "workbook": "F:\\CODEX\\Email_Automation_V2\\PowerSoft\\PowerSoftmail_automation_v2.xlsx", "pending": 6, "failed": 0}
+{"timestamp": "2026-07-20T05:08:03.684786+00:00", "event": "Final dashboard totals", "pending": 6, "failed": 0, "workbook_count": 1}
+{"timestamp": "2026-07-20T05:12:45.454751+00:00", "event": "Configured workbook discovered", "source": "Schedule", "schedule": "A", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmp7ygfo7x1\\first.xlsx"}
+{"timestamp": "2026-07-20T05:12:45.456159+00:00", "event": "Configured workbook discovered", "source": "Schedule", "schedule": "B", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmp7ygfo7x1\\second.xlsx"}
+{"timestamp": "2026-07-20T05:12:45.457820+00:00", "event": "Configured workbook discovered", "source": "Manual Send", "schedule": "", "workbook": "F:\\CODEX\\Email_automation\\mail_list.xlsx"}
+{"timestamp": "2026-07-20T05:12:45.463854+00:00", "event": "Workbook scanned", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmp7ygfo7x1\\first.xlsx", "pending": 1, "failed": 1}
+{"timestamp": "2026-07-20T05:12:45.469049+00:00", "event": "Workbook scanned", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmp7ygfo7x1\\second.xlsx", "pending": 2, "failed": 1}
+{"timestamp": "2026-07-20T05:12:45.577073+00:00", "event": "Workbook scanned", "workbook": "F:\\CODEX\\Email_automation\\mail_list.xlsx", "pending": 0, "failed": 5}
+{"timestamp": "2026-07-20T05:12:45.578347+00:00", "event": "Final dashboard totals", "pending": 3, "failed": 7, "workbook_count": 3}
+{"timestamp": "2026-07-20T05:12:45.589629+00:00", "event": "Configured workbook discovered", "source": "Schedule", "schedule": "One", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmpattmdn76\\one.xlsx"}
+{"timestamp": "2026-07-20T05:12:45.591391+00:00", "event": "Configured workbook discovered", "source": "Manual Send", "schedule": "", "workbook": "F:\\CODEX\\Email_automation\\mail_list.xlsx"}
+{"timestamp": "2026-07-20T05:12:45.596669+00:00", "event": "Workbook scanned", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmpattmdn76\\one.xlsx", "pending": 2, "failed": 1}
+{"timestamp": "2026-07-20T05:12:45.698154+00:00", "event": "Workbook scanned", "workbook": "F:\\CODEX\\Email_automation\\mail_list.xlsx", "pending": 0, "failed": 5}
+{"timestamp": "2026-07-20T05:12:45.699511+00:00", "event": "Final dashboard totals", "pending": 2, "failed": 6, "workbook_count": 2}
+{"timestamp": "2026-07-20T05:12:45.716530+00:00", "event": "Configured workbook discovered", "source": "Schedule", "schedule": "Active", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmpzmxgw4hq\\active.xlsx"}
+{"timestamp": "2026-07-20T05:12:45.717839+00:00", "event": "Duplicate workbook skipped", "source": "Schedule", "schedule": "Duplicate", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmpzmxgw4hq\\active.xlsx", "reason": "Duplicate workbook path"}
+{"timestamp": "2026-07-20T05:12:45.718933+00:00", "event": "Workbook skipped", "source": "Schedule", "schedule": "Disabled", "reason": "Schedule disabled"}
+{"timestamp": "2026-07-20T05:12:45.720488+00:00", "event": "Missing workbook skipped", "source": "Schedule", "schedule": "Missing", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmpzmxgw4hq\\missing.xlsx", "reason": "Workbook missing"}
+{"timestamp": "2026-07-20T05:12:45.721600+00:00", "event": "Workbook skipped", "source": "Schedule", "schedule": "Empty", "reason": "Empty workbook path"}
+{"timestamp": "2026-07-20T05:12:45.723333+00:00", "event": "Configured workbook discovered", "source": "Manual Send", "schedule": "", "workbook": "F:\\CODEX\\Email_automation\\mail_list.xlsx"}
+{"timestamp": "2026-07-20T05:12:45.724860+00:00", "event": "Configured workbook discovered", "source": "Schedule", "schedule": "Active", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmpzmxgw4hq\\active.xlsx"}
+{"timestamp": "2026-07-20T05:12:45.726206+00:00", "event": "Duplicate workbook skipped", "source": "Schedule", "schedule": "Duplicate", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmpzmxgw4hq\\active.xlsx", "reason": "Duplicate workbook path"}
+{"timestamp": "2026-07-20T05:12:45.727345+00:00", "event": "Workbook skipped", "source": "Schedule", "schedule": "Disabled", "reason": "Schedule disabled"}
+{"timestamp": "2026-07-20T05:12:45.728762+00:00", "event": "Missing workbook skipped", "source": "Schedule", "schedule": "Missing", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmpzmxgw4hq\\missing.xlsx", "reason": "Workbook missing"}
+{"timestamp": "2026-07-20T05:12:45.729899+00:00", "event": "Workbook skipped", "source": "Schedule", "schedule": "Empty", "reason": "Empty workbook path"}
+{"timestamp": "2026-07-20T05:12:45.731664+00:00", "event": "Configured workbook discovered", "source": "Manual Send", "schedule": "", "workbook": "F:\\CODEX\\Email_automation\\mail_list.xlsx"}
+{"timestamp": "2026-07-20T05:12:45.736928+00:00", "event": "Workbook scanned", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmpzmxgw4hq\\active.xlsx", "pending": 1, "failed": 1}
+{"timestamp": "2026-07-20T05:12:45.865775+00:00", "event": "Workbook scanned", "workbook": "F:\\CODEX\\Email_automation\\mail_list.xlsx", "pending": 0, "failed": 5}
+{"timestamp": "2026-07-20T05:12:45.867524+00:00", "event": "Final dashboard totals", "pending": 1, "failed": 6, "workbook_count": 2}
+{"timestamp": "2026-07-20T05:13:17.075037+00:00", "event": "Configured workbook discovered", "source": "Manual Send", "schedule": "", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmpwwnowbw2\\manual.xlsx"}
+{"timestamp": "2026-07-20T05:13:17.076114+00:00", "event": "Configured workbook discovered", "source": "Manual Send", "schedule": "", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmpwwnowbw2\\manual.xlsx"}
+{"timestamp": "2026-07-20T05:13:17.081921+00:00", "event": "Workbook scanned", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmpwwnowbw2\\manual.xlsx", "pending": 1, "failed": 2}
+{"timestamp": "2026-07-20T05:13:17.082698+00:00", "event": "Final dashboard totals", "pending": 1, "failed": 2, "workbook_count": 1}
+{"timestamp": "2026-07-20T05:13:17.097741+00:00", "event": "Configured workbook discovered", "source": "Schedule", "schedule": "A", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmpgwuov1lc\\first.xlsx"}
+{"timestamp": "2026-07-20T05:13:17.098651+00:00", "event": "Configured workbook discovered", "source": "Schedule", "schedule": "B", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmpgwuov1lc\\second.xlsx"}
+{"timestamp": "2026-07-20T05:13:17.104012+00:00", "event": "Workbook scanned", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmpgwuov1lc\\first.xlsx", "pending": 1, "failed": 1}
+{"timestamp": "2026-07-20T05:13:17.109020+00:00", "event": "Workbook scanned", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmpgwuov1lc\\second.xlsx", "pending": 2, "failed": 1}
+{"timestamp": "2026-07-20T05:13:17.109957+00:00", "event": "Final dashboard totals", "pending": 3, "failed": 2, "workbook_count": 2}
+{"timestamp": "2026-07-20T05:13:17.120240+00:00", "event": "Configured workbook discovered", "source": "Schedule", "schedule": "One", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmpfyg505la\\one.xlsx"}
+{"timestamp": "2026-07-20T05:13:17.125705+00:00", "event": "Workbook scanned", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmpfyg505la\\one.xlsx", "pending": 2, "failed": 1}
+{"timestamp": "2026-07-20T05:13:17.126526+00:00", "event": "Final dashboard totals", "pending": 2, "failed": 1, "workbook_count": 1}
+{"timestamp": "2026-07-20T05:13:17.142221+00:00", "event": "Configured workbook discovered", "source": "Schedule", "schedule": "Active", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmps247v7wo\\active.xlsx"}
+{"timestamp": "2026-07-20T05:13:17.143190+00:00", "event": "Duplicate workbook skipped", "source": "Schedule", "schedule": "Duplicate", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmps247v7wo\\active.xlsx", "reason": "Duplicate workbook path"}
+{"timestamp": "2026-07-20T05:13:17.144113+00:00", "event": "Workbook skipped", "source": "Schedule", "schedule": "Disabled", "reason": "Schedule disabled"}
+{"timestamp": "2026-07-20T05:13:17.145233+00:00", "event": "Missing workbook skipped", "source": "Schedule", "schedule": "Missing", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmps247v7wo\\missing.xlsx", "reason": "Workbook missing"}
+{"timestamp": "2026-07-20T05:13:17.145965+00:00", "event": "Workbook skipped", "source": "Schedule", "schedule": "Empty", "reason": "Empty workbook path"}
+{"timestamp": "2026-07-20T05:13:17.147203+00:00", "event": "Configured workbook discovered", "source": "Schedule", "schedule": "Active", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmps247v7wo\\active.xlsx"}
+{"timestamp": "2026-07-20T05:13:17.148118+00:00", "event": "Duplicate workbook skipped", "source": "Schedule", "schedule": "Duplicate", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmps247v7wo\\active.xlsx", "reason": "Duplicate workbook path"}
+{"timestamp": "2026-07-20T05:13:17.148805+00:00", "event": "Workbook skipped", "source": "Schedule", "schedule": "Disabled", "reason": "Schedule disabled"}
+{"timestamp": "2026-07-20T05:13:17.149806+00:00", "event": "Missing workbook skipped", "source": "Schedule", "schedule": "Missing", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmps247v7wo\\missing.xlsx", "reason": "Workbook missing"}
+{"timestamp": "2026-07-20T05:13:17.150546+00:00", "event": "Workbook skipped", "source": "Schedule", "schedule": "Empty", "reason": "Empty workbook path"}
+{"timestamp": "2026-07-20T05:13:17.156634+00:00", "event": "Workbook scanned", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmps247v7wo\\active.xlsx", "pending": 1, "failed": 1}
+{"timestamp": "2026-07-20T05:13:17.157423+00:00", "event": "Final dashboard totals", "pending": 1, "failed": 1, "workbook_count": 1}
+{"timestamp": "2026-07-20T05:13:34.984162+00:00", "event": "Configured workbook discovered", "source": "Manual Send", "schedule": "", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmp4011lyb4\\manual.xlsx"}
+{"timestamp": "2026-07-20T05:13:34.985310+00:00", "event": "Configured workbook discovered", "source": "Manual Send", "schedule": "", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmp4011lyb4\\manual.xlsx"}
+{"timestamp": "2026-07-20T05:13:34.993817+00:00", "event": "Workbook scanned", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmp4011lyb4\\manual.xlsx", "pending": 1, "failed": 2}
+{"timestamp": "2026-07-20T05:13:34.994665+00:00", "event": "Final dashboard totals", "pending": 1, "failed": 2, "workbook_count": 1}
+{"timestamp": "2026-07-20T05:13:35.012013+00:00", "event": "Configured workbook discovered", "source": "Schedule", "schedule": "A", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmpyt8ikfqr\\first.xlsx"}
+{"timestamp": "2026-07-20T05:13:35.012938+00:00", "event": "Configured workbook discovered", "source": "Schedule", "schedule": "B", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmpyt8ikfqr\\second.xlsx"}
+{"timestamp": "2026-07-20T05:13:35.017782+00:00", "event": "Workbook scanned", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmpyt8ikfqr\\first.xlsx", "pending": 1, "failed": 1}
+{"timestamp": "2026-07-20T05:13:35.024276+00:00", "event": "Workbook scanned", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmpyt8ikfqr\\second.xlsx", "pending": 2, "failed": 1}
+{"timestamp": "2026-07-20T05:13:35.025043+00:00", "event": "Final dashboard totals", "pending": 3, "failed": 2, "workbook_count": 2}
+{"timestamp": "2026-07-20T05:13:35.033561+00:00", "event": "Configured workbook discovered", "source": "Schedule", "schedule": "One", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmpslm1sn9e\\one.xlsx"}
+{"timestamp": "2026-07-20T05:13:35.039248+00:00", "event": "Workbook scanned", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmpslm1sn9e\\one.xlsx", "pending": 2, "failed": 1}
+{"timestamp": "2026-07-20T05:13:35.040122+00:00", "event": "Final dashboard totals", "pending": 2, "failed": 1, "workbook_count": 1}
+{"timestamp": "2026-07-20T05:13:35.054823+00:00", "event": "Configured workbook discovered", "source": "Schedule", "schedule": "Active", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmpi64i179g\\active.xlsx"}
+{"timestamp": "2026-07-20T05:13:35.055755+00:00", "event": "Duplicate workbook skipped", "source": "Schedule", "schedule": "Duplicate", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmpi64i179g\\active.xlsx", "reason": "Duplicate workbook path"}
+{"timestamp": "2026-07-20T05:13:35.056500+00:00", "event": "Workbook skipped", "source": "Schedule", "schedule": "Disabled", "reason": "Schedule disabled"}
+{"timestamp": "2026-07-20T05:13:35.057561+00:00", "event": "Missing workbook skipped", "source": "Schedule", "schedule": "Missing", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmpi64i179g\\missing.xlsx", "reason": "Workbook missing"}
+{"timestamp": "2026-07-20T05:13:35.058308+00:00", "event": "Workbook skipped", "source": "Schedule", "schedule": "Empty", "reason": "Empty workbook path"}
+{"timestamp": "2026-07-20T05:13:35.059593+00:00", "event": "Configured workbook discovered", "source": "Schedule", "schedule": "Active", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmpi64i179g\\active.xlsx"}
+{"timestamp": "2026-07-20T05:13:35.060833+00:00", "event": "Duplicate workbook skipped", "source": "Schedule", "schedule": "Duplicate", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmpi64i179g\\active.xlsx", "reason": "Duplicate workbook path"}
+{"timestamp": "2026-07-20T05:13:35.061617+00:00", "event": "Workbook skipped", "source": "Schedule", "schedule": "Disabled", "reason": "Schedule disabled"}
+{"timestamp": "2026-07-20T05:13:35.062831+00:00", "event": "Missing workbook skipped", "source": "Schedule", "schedule": "Missing", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmpi64i179g\\missing.xlsx", "reason": "Workbook missing"}
+{"timestamp": "2026-07-20T05:13:35.063805+00:00", "event": "Workbook skipped", "source": "Schedule", "schedule": "Empty", "reason": "Empty workbook path"}
+{"timestamp": "2026-07-20T05:13:35.070904+00:00", "event": "Workbook scanned", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmpi64i179g\\active.xlsx", "pending": 1, "failed": 1}
+{"timestamp": "2026-07-20T05:13:35.071760+00:00", "event": "Final dashboard totals", "pending": 1, "failed": 1, "workbook_count": 1}
+{"timestamp": "2026-07-20T05:47:48.464587+00:00", "event": "Missing workbook skipped", "source": "Schedule", "schedule": "test", "workbook": "F:\\CODEX\\Email_Automation_V2\\mail_automation_v2.xlsx", "reason": "Workbook missing"}
+{"timestamp": "2026-07-20T05:47:48.466254+00:00", "event": "Configured workbook discovered", "source": "Schedule", "schedule": "Test1", "workbook": "F:\\CODEX\\Email_Automation_V2\\PowerSoft\\PowerSoftmail_automation_v2.xlsx"}
+{"timestamp": "2026-07-20T05:47:48.468679+00:00", "event": "Configured workbook discovered", "source": "Manual Send", "schedule": "", "workbook": "F:\\CODEX\\Email_automation\\mail_list.xlsx"}
+{"timestamp": "2026-07-20T05:47:48.480224+00:00", "event": "Workbook scanned", "workbook": "F:\\CODEX\\Email_Automation_V2\\PowerSoft\\PowerSoftmail_automation_v2.xlsx", "pending": 6, "failed": 0}
+{"timestamp": "2026-07-20T05:47:48.570857+00:00", "event": "Workbook scanned", "workbook": "F:\\CODEX\\Email_automation\\mail_list.xlsx", "pending": 0, "failed": 5}
+{"timestamp": "2026-07-20T05:47:48.572004+00:00", "event": "Final dashboard totals", "pending": 6, "failed": 5, "workbook_count": 2}
+{"timestamp": "2026-07-20T05:49:41.400832+00:00", "event": "Missing workbook skipped", "source": "Schedule", "schedule": "test", "workbook": "F:\\CODEX\\Email_Automation_V2\\mail_automation_v2.xlsx", "reason": "Workbook missing"}
+{"timestamp": "2026-07-20T05:49:41.402138+00:00", "event": "Configured workbook discovered", "source": "Schedule", "schedule": "Test1", "workbook": "F:\\CODEX\\Email_Automation_V2\\PowerSoft\\PowerSoftmail_automation_v2.xlsx"}
+{"timestamp": "2026-07-20T05:49:41.403800+00:00", "event": "Configured workbook discovered", "source": "Manual Send", "schedule": "", "workbook": "F:\\CODEX\\Email_automation\\mail_list.xlsx"}
+{"timestamp": "2026-07-20T05:49:41.414814+00:00", "event": "Workbook scanned", "workbook": "F:\\CODEX\\Email_Automation_V2\\PowerSoft\\PowerSoftmail_automation_v2.xlsx", "pending": 6, "failed": 0}
+{"timestamp": "2026-07-20T05:49:41.505509+00:00", "event": "Workbook scanned", "workbook": "F:\\CODEX\\Email_automation\\mail_list.xlsx", "pending": 0, "failed": 5}
+{"timestamp": "2026-07-20T05:49:41.507381+00:00", "event": "Final dashboard totals", "pending": 6, "failed": 5, "workbook_count": 2}
+{"timestamp": "2026-07-20T05:50:36.462908+00:00", "event": "Workbook skipped", "source": "Schedule", "schedule": "test", "reason": "Schedule disabled"}
+{"timestamp": "2026-07-20T05:50:36.464048+00:00", "event": "Workbook skipped", "source": "Schedule", "schedule": "Test1", "reason": "Schedule disabled"}
+{"timestamp": "2026-07-20T05:50:36.465997+00:00", "event": "Configured workbook discovered", "source": "Manual Send", "schedule": "", "workbook": "F:\\CODEX\\Email_automation\\mail_list.xlsx"}
+{"timestamp": "2026-07-20T05:50:36.559107+00:00", "event": "Workbook scanned", "workbook": "F:\\CODEX\\Email_automation\\mail_list.xlsx", "pending": 0, "failed": 5}
+{"timestamp": "2026-07-20T05:50:36.560244+00:00", "event": "Final dashboard totals", "pending": 0, "failed": 5, "workbook_count": 1}
+{"timestamp": "2026-07-20T05:51:57.868098+00:00", "event": "Workbook skipped", "source": "Schedule", "schedule": "test", "reason": "Schedule disabled"}
+{"timestamp": "2026-07-20T05:51:57.869322+00:00", "event": "Workbook skipped", "source": "Schedule", "schedule": "Test1", "reason": "Schedule disabled"}
+{"timestamp": "2026-07-20T05:51:57.871135+00:00", "event": "Configured workbook discovered", "source": "Manual Send", "schedule": "", "workbook": "F:\\CODEX\\Email_automation\\mail_list.xlsx"}
+{"timestamp": "2026-07-20T05:51:57.960999+00:00", "event": "Workbook scanned", "workbook": "F:\\CODEX\\Email_automation\\mail_list.xlsx", "pending": 0, "failed": 5}
+{"timestamp": "2026-07-20T05:51:57.962131+00:00", "event": "Final dashboard totals", "pending": 0, "failed": 5, "workbook_count": 1}
+{"timestamp": "2026-07-20T05:53:41.072744+00:00", "event": "Missing workbook skipped", "source": "Schedule", "schedule": "test", "workbook": "F:\\CODEX\\Email_Automation_V2\\mail_automation_v2.xlsx", "reason": "Workbook missing"}
+{"timestamp": "2026-07-20T05:53:41.074069+00:00", "event": "Configured workbook discovered", "source": "Schedule", "schedule": "Test1", "workbook": "F:\\CODEX\\Email_Automation_V2\\PowerSoft\\PowerSoftmail_automation_v2.xlsx"}
+{"timestamp": "2026-07-20T05:53:41.075791+00:00", "event": "Configured workbook discovered", "source": "Manual Send", "schedule": "", "workbook": "F:\\CODEX\\Email_automation\\mail_list.xlsx"}
+{"timestamp": "2026-07-20T05:53:41.085807+00:00", "event": "Workbook scanned", "workbook": "F:\\CODEX\\Email_Automation_V2\\PowerSoft\\PowerSoftmail_automation_v2.xlsx", "pending": 6, "failed": 0}
+{"timestamp": "2026-07-20T05:53:41.175880+00:00", "event": "Workbook scanned", "workbook": "F:\\CODEX\\Email_automation\\mail_list.xlsx", "pending": 0, "failed": 5}
+{"timestamp": "2026-07-20T05:53:41.176990+00:00", "event": "Final dashboard totals", "pending": 6, "failed": 5, "workbook_count": 2}
+{"timestamp": "2026-07-20T05:58:47.465632+00:00", "event": "Configured workbook discovered", "source": "Manual Send", "schedule": "", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmp1u96urbh\\manual.xlsx"}
+{"timestamp": "2026-07-20T05:58:47.466923+00:00", "event": "Configured workbook discovered", "source": "Manual Send", "schedule": "", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmp1u96urbh\\manual.xlsx"}
+{"timestamp": "2026-07-20T05:58:47.474367+00:00", "event": "Workbook scanned", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmp1u96urbh\\manual.xlsx", "row_count": 3, "pending": 1, "failed": 2}
+{"timestamp": "2026-07-20T05:58:47.475211+00:00", "event": "Workbook processing completed", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmp1u96urbh\\manual.xlsx", "row_count": 3, "pending": 1, "failed": 2}
+{"timestamp": "2026-07-20T05:58:47.476031+00:00", "event": "Final dashboard totals", "grand_total_mail": 3, "pending": 1, "failed": 2, "workbook_count": 1}
+{"timestamp": "2026-07-20T05:58:47.476841+00:00", "event": "Final Grand Total Mail", "grand_total_mail": 3, "workbook_count": 1}
+{"timestamp": "2026-07-20T05:58:47.493615+00:00", "event": "Configured workbook discovered", "source": "Schedule", "schedule": "A", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmps574zqin\\first.xlsx"}
+{"timestamp": "2026-07-20T05:58:47.494618+00:00", "event": "Configured workbook discovered", "source": "Schedule", "schedule": "B", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmps574zqin\\second.xlsx"}
+{"timestamp": "2026-07-20T05:58:47.499932+00:00", "event": "Workbook scanned", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmps574zqin\\first.xlsx", "row_count": 3, "pending": 1, "failed": 1}
+{"timestamp": "2026-07-20T05:58:47.500682+00:00", "event": "Workbook processing completed", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmps574zqin\\first.xlsx", "row_count": 3, "pending": 1, "failed": 1}
+{"timestamp": "2026-07-20T05:58:47.506157+00:00", "event": "Workbook scanned", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmps574zqin\\second.xlsx", "row_count": 3, "pending": 2, "failed": 1}
+{"timestamp": "2026-07-20T05:58:47.507380+00:00", "event": "Workbook processing completed", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmps574zqin\\second.xlsx", "row_count": 3, "pending": 2, "failed": 1}
+{"timestamp": "2026-07-20T05:58:47.508284+00:00", "event": "Final dashboard totals", "grand_total_mail": 6, "pending": 3, "failed": 2, "workbook_count": 2}
+{"timestamp": "2026-07-20T05:58:47.509001+00:00", "event": "Final Grand Total Mail", "grand_total_mail": 6, "workbook_count": 2}
+{"timestamp": "2026-07-20T05:58:47.518213+00:00", "event": "Configured workbook discovered", "source": "Schedule", "schedule": "One", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmpu201fkps\\one.xlsx"}
+{"timestamp": "2026-07-20T05:58:47.524972+00:00", "event": "Workbook scanned", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmpu201fkps\\one.xlsx", "row_count": 4, "pending": 2, "failed": 1}
+{"timestamp": "2026-07-20T05:58:47.526053+00:00", "event": "Workbook processing completed", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmpu201fkps\\one.xlsx", "row_count": 4, "pending": 2, "failed": 1}
+{"timestamp": "2026-07-20T05:58:47.526895+00:00", "event": "Final dashboard totals", "grand_total_mail": 4, "pending": 2, "failed": 1, "workbook_count": 1}
+{"timestamp": "2026-07-20T05:58:47.527721+00:00", "event": "Final Grand Total Mail", "grand_total_mail": 4, "workbook_count": 1}
+{"timestamp": "2026-07-20T05:58:47.546827+00:00", "event": "Configured workbook discovered", "source": "Schedule", "schedule": "Active", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmp8o7ik7ic\\active.xlsx"}
+{"timestamp": "2026-07-20T05:58:47.547829+00:00", "event": "Duplicate workbook skipped", "source": "Schedule", "schedule": "Duplicate", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmp8o7ik7ic\\active.xlsx", "reason": "Duplicate workbook path"}
+{"timestamp": "2026-07-20T05:58:47.548541+00:00", "event": "Workbook skipped", "source": "Schedule", "schedule": "Disabled", "reason": "Schedule disabled"}
+{"timestamp": "2026-07-20T05:58:47.549576+00:00", "event": "Missing workbook skipped", "source": "Schedule", "schedule": "Missing", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmp8o7ik7ic\\missing.xlsx", "reason": "Workbook missing"}
+{"timestamp": "2026-07-20T05:58:47.550297+00:00", "event": "Workbook skipped", "source": "Schedule", "schedule": "Empty", "reason": "Empty workbook path"}
+{"timestamp": "2026-07-20T05:58:47.551290+00:00", "event": "Configured workbook discovered", "source": "Schedule", "schedule": "Active", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmp8o7ik7ic\\active.xlsx"}
+{"timestamp": "2026-07-20T05:58:47.552219+00:00", "event": "Duplicate workbook skipped", "source": "Schedule", "schedule": "Duplicate", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmp8o7ik7ic\\active.xlsx", "reason": "Duplicate workbook path"}
+{"timestamp": "2026-07-20T05:58:47.552943+00:00", "event": "Workbook skipped", "source": "Schedule", "schedule": "Disabled", "reason": "Schedule disabled"}
+{"timestamp": "2026-07-20T05:58:47.553954+00:00", "event": "Missing workbook skipped", "source": "Schedule", "schedule": "Missing", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmp8o7ik7ic\\missing.xlsx", "reason": "Workbook missing"}
+{"timestamp": "2026-07-20T05:58:47.554727+00:00", "event": "Workbook skipped", "source": "Schedule", "schedule": "Empty", "reason": "Empty workbook path"}
+{"timestamp": "2026-07-20T05:58:47.561226+00:00", "event": "Workbook scanned", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmp8o7ik7ic\\active.xlsx", "row_count": 2, "pending": 1, "failed": 1}
+{"timestamp": "2026-07-20T05:58:47.561970+00:00", "event": "Workbook processing completed", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmp8o7ik7ic\\active.xlsx", "row_count": 2, "pending": 1, "failed": 1}
+{"timestamp": "2026-07-20T05:58:47.562672+00:00", "event": "Final dashboard totals", "grand_total_mail": 2, "pending": 1, "failed": 1, "workbook_count": 1}
+{"timestamp": "2026-07-20T05:58:47.563464+00:00", "event": "Final Grand Total Mail", "grand_total_mail": 2, "workbook_count": 1}
+{"timestamp": "2026-07-20T05:58:58.739758+00:00", "event": "Configured workbook discovered", "source": "Manual Send", "schedule": "", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmpp5h05juz\\manual.xlsx"}
+{"timestamp": "2026-07-20T05:58:58.741368+00:00", "event": "Configured workbook discovered", "source": "Manual Send", "schedule": "", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmpp5h05juz\\manual.xlsx"}
+{"timestamp": "2026-07-20T05:58:58.750255+00:00", "event": "Workbook scanned", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmpp5h05juz\\manual.xlsx", "row_count": 3, "pending": 1, "failed": 2}
+{"timestamp": "2026-07-20T05:58:58.751136+00:00", "event": "Workbook processing completed", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmpp5h05juz\\manual.xlsx", "row_count": 3, "pending": 1, "failed": 2}
+{"timestamp": "2026-07-20T05:58:58.751920+00:00", "event": "Final dashboard totals", "grand_total_mail": 3, "pending": 1, "failed": 2, "workbook_count": 1}
+{"timestamp": "2026-07-20T05:58:58.752663+00:00", "event": "Final Grand Total Mail", "grand_total_mail": 3, "workbook_count": 1}
+{"timestamp": "2026-07-20T05:58:58.785548+00:00", "event": "Configured workbook discovered", "source": "Schedule", "schedule": "A", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmpvcj4bb3x\\first.xlsx"}
+{"timestamp": "2026-07-20T05:58:58.786461+00:00", "event": "Configured workbook discovered", "source": "Schedule", "schedule": "B", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmpvcj4bb3x\\second.xlsx"}
+{"timestamp": "2026-07-20T05:58:58.794196+00:00", "event": "Workbook scanned", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmpvcj4bb3x\\first.xlsx", "row_count": 3, "pending": 1, "failed": 1}
+{"timestamp": "2026-07-20T05:58:58.794888+00:00", "event": "Workbook processing completed", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmpvcj4bb3x\\first.xlsx", "row_count": 3, "pending": 1, "failed": 1}
+{"timestamp": "2026-07-20T05:58:58.800276+00:00", "event": "Workbook scanned", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmpvcj4bb3x\\second.xlsx", "row_count": 3, "pending": 2, "failed": 1}
+{"timestamp": "2026-07-20T05:58:58.801001+00:00", "event": "Workbook processing completed", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmpvcj4bb3x\\second.xlsx", "row_count": 3, "pending": 2, "failed": 1}
+{"timestamp": "2026-07-20T05:58:58.801695+00:00", "event": "Final dashboard totals", "grand_total_mail": 6, "pending": 3, "failed": 2, "workbook_count": 2}
+{"timestamp": "2026-07-20T05:58:58.802358+00:00", "event": "Final Grand Total Mail", "grand_total_mail": 6, "workbook_count": 2}
+{"timestamp": "2026-07-20T05:58:58.814483+00:00", "event": "Configured workbook discovered", "source": "Schedule", "schedule": "One", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmp7v30s6hl\\one.xlsx"}
+{"timestamp": "2026-07-20T05:58:58.820755+00:00", "event": "Workbook scanned", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmp7v30s6hl\\one.xlsx", "row_count": 4, "pending": 2, "failed": 1}
+{"timestamp": "2026-07-20T05:58:58.821704+00:00", "event": "Workbook processing completed", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmp7v30s6hl\\one.xlsx", "row_count": 4, "pending": 2, "failed": 1}
+{"timestamp": "2026-07-20T05:58:58.822889+00:00", "event": "Final dashboard totals", "grand_total_mail": 4, "pending": 2, "failed": 1, "workbook_count": 1}
+{"timestamp": "2026-07-20T05:58:58.823777+00:00", "event": "Final Grand Total Mail", "grand_total_mail": 4, "workbook_count": 1}
+{"timestamp": "2026-07-20T05:58:58.840206+00:00", "event": "Configured workbook discovered", "source": "Schedule", "schedule": "Active", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmp2v2ecngc\\active.xlsx"}
+{"timestamp": "2026-07-20T05:58:58.841514+00:00", "event": "Duplicate workbook skipped", "source": "Schedule", "schedule": "Duplicate", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmp2v2ecngc\\active.xlsx", "reason": "Duplicate workbook path"}
+{"timestamp": "2026-07-20T05:58:58.842385+00:00", "event": "Workbook skipped", "source": "Schedule", "schedule": "Disabled", "reason": "Schedule disabled"}
+{"timestamp": "2026-07-20T05:58:58.843558+00:00", "event": "Missing workbook skipped", "source": "Schedule", "schedule": "Missing", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmp2v2ecngc\\missing.xlsx", "reason": "Workbook missing"}
+{"timestamp": "2026-07-20T05:58:58.844285+00:00", "event": "Workbook skipped", "source": "Schedule", "schedule": "Empty", "reason": "Empty workbook path"}
+{"timestamp": "2026-07-20T05:58:58.845235+00:00", "event": "Configured workbook discovered", "source": "Schedule", "schedule": "Active", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmp2v2ecngc\\active.xlsx"}
+{"timestamp": "2026-07-20T05:58:58.846113+00:00", "event": "Duplicate workbook skipped", "source": "Schedule", "schedule": "Duplicate", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmp2v2ecngc\\active.xlsx", "reason": "Duplicate workbook path"}
+{"timestamp": "2026-07-20T05:58:58.846811+00:00", "event": "Workbook skipped", "source": "Schedule", "schedule": "Disabled", "reason": "Schedule disabled"}
+{"timestamp": "2026-07-20T05:58:58.847771+00:00", "event": "Missing workbook skipped", "source": "Schedule", "schedule": "Missing", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmp2v2ecngc\\missing.xlsx", "reason": "Workbook missing"}
+{"timestamp": "2026-07-20T05:58:58.848453+00:00", "event": "Workbook skipped", "source": "Schedule", "schedule": "Empty", "reason": "Empty workbook path"}
+{"timestamp": "2026-07-20T05:58:58.853364+00:00", "event": "Workbook scanned", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmp2v2ecngc\\active.xlsx", "row_count": 2, "pending": 1, "failed": 1}
+{"timestamp": "2026-07-20T05:58:58.854086+00:00", "event": "Workbook processing completed", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmp2v2ecngc\\active.xlsx", "row_count": 2, "pending": 1, "failed": 1}
+{"timestamp": "2026-07-20T05:58:58.854778+00:00", "event": "Final dashboard totals", "grand_total_mail": 2, "pending": 1, "failed": 1, "workbook_count": 1}
+{"timestamp": "2026-07-20T05:58:58.855825+00:00", "event": "Final Grand Total Mail", "grand_total_mail": 2, "workbook_count": 1}
+{"timestamp": "2026-07-20T06:00:38.603341+00:00", "event": "Missing workbook skipped", "source": "Schedule", "schedule": "test", "workbook": "F:\\CODEX\\Email_Automation_V2\\mail_automation_v2.xlsx", "reason": "Workbook missing"}
+{"timestamp": "2026-07-20T06:00:38.604884+00:00", "event": "Configured workbook discovered", "source": "Schedule", "schedule": "Test1", "workbook": "F:\\CODEX\\Email_Automation_V2\\PowerSoft\\PowerSoftmail_automation_v2.xlsx"}
+{"timestamp": "2026-07-20T06:00:38.606878+00:00", "event": "Configured workbook discovered", "source": "Manual Send", "schedule": "", "workbook": "F:\\CODEX\\Email_automation\\mail_list.xlsx"}
+{"timestamp": "2026-07-20T06:00:38.618541+00:00", "event": "Workbook scanned", "workbook": "F:\\CODEX\\Email_Automation_V2\\PowerSoft\\PowerSoftmail_automation_v2.xlsx", "row_count": 9, "pending": 6, "failed": 0}
+{"timestamp": "2026-07-20T06:00:38.619610+00:00", "event": "Workbook processing completed", "workbook": "F:\\CODEX\\Email_Automation_V2\\PowerSoft\\PowerSoftmail_automation_v2.xlsx", "row_count": 9, "pending": 6, "failed": 0}
+{"timestamp": "2026-07-20T06:00:38.711479+00:00", "event": "Workbook scanned", "workbook": "F:\\CODEX\\Email_automation\\mail_list.xlsx", "row_count": 378, "pending": 0, "failed": 5}
+{"timestamp": "2026-07-20T06:00:38.712607+00:00", "event": "Workbook processing completed", "workbook": "F:\\CODEX\\Email_automation\\mail_list.xlsx", "row_count": 378, "pending": 0, "failed": 5}
+{"timestamp": "2026-07-20T06:00:38.713713+00:00", "event": "Final dashboard totals", "grand_total_mail": 387, "pending": 6, "failed": 5, "workbook_count": 2}
+{"timestamp": "2026-07-20T06:00:38.714751+00:00", "event": "Final Grand Total Mail", "grand_total_mail": 387, "workbook_count": 2}
+{"timestamp": "2026-07-20T06:01:53.342603+00:00", "event": "Missing workbook skipped", "source": "Schedule", "schedule": "test", "workbook": "F:\\CODEX\\Email_Automation_V2\\mail_automation_v2.xlsx", "reason": "Workbook missing"}
+{"timestamp": "2026-07-20T06:01:53.343893+00:00", "event": "Configured workbook discovered", "source": "Schedule", "schedule": "Test1", "workbook": "F:\\CODEX\\Email_Automation_V2\\PowerSoft\\PowerSoftmail_automation_v2.xlsx"}
+{"timestamp": "2026-07-20T06:01:53.345686+00:00", "event": "Configured workbook discovered", "source": "Manual Send", "schedule": "", "workbook": "F:\\CODEX\\Email_automation\\mail_list.xlsx"}
+{"timestamp": "2026-07-20T06:01:53.355959+00:00", "event": "Workbook scanned", "workbook": "F:\\CODEX\\Email_Automation_V2\\PowerSoft\\PowerSoftmail_automation_v2.xlsx", "row_count": 9, "pending": 6, "failed": 0}
+{"timestamp": "2026-07-20T06:01:53.357448+00:00", "event": "Workbook processing completed", "workbook": "F:\\CODEX\\Email_Automation_V2\\PowerSoft\\PowerSoftmail_automation_v2.xlsx", "row_count": 9, "pending": 6, "failed": 0}
+{"timestamp": "2026-07-20T06:01:53.445789+00:00", "event": "Workbook scanned", "workbook": "F:\\CODEX\\Email_automation\\mail_list.xlsx", "row_count": 378, "pending": 0, "failed": 5}
+{"timestamp": "2026-07-20T06:01:53.446890+00:00", "event": "Workbook processing completed", "workbook": "F:\\CODEX\\Email_automation\\mail_list.xlsx", "row_count": 378, "pending": 0, "failed": 5}
+{"timestamp": "2026-07-20T06:01:53.447972+00:00", "event": "Final dashboard totals", "grand_total_mail": 387, "pending": 6, "failed": 5, "workbook_count": 2}
+{"timestamp": "2026-07-20T06:01:53.449059+00:00", "event": "Final Grand Total Mail", "grand_total_mail": 387, "workbook_count": 2}
+{"timestamp": "2026-07-20T06:02:26.052396+00:00", "event": "Missing workbook skipped", "source": "Schedule", "schedule": "test", "workbook": "F:\\CODEX\\Email_Automation_V2\\mail_automation_v2.xlsx", "reason": "Workbook missing"}
+{"timestamp": "2026-07-20T06:02:26.053732+00:00", "event": "Configured workbook discovered", "source": "Schedule", "schedule": "Test1", "workbook": "F:\\CODEX\\Email_Automation_V2\\PowerSoft\\PowerSoftmail_automation_v2.xlsx"}
+{"timestamp": "2026-07-20T06:02:26.055404+00:00", "event": "Configured workbook discovered", "source": "Manual Send", "schedule": "", "workbook": "F:\\CODEX\\Email_automation\\mail_list.xlsx"}
+{"timestamp": "2026-07-20T06:04:58.754247+00:00", "event": "Configured workbook discovered", "source": "Schedule", "schedule": "Test1", "workbook": "F:\\CODEX\\Email_Automation_V2\\PowerSoft\\PowerSoftmail_automation_v2.xlsx"}
+{"timestamp": "2026-07-20T06:04:58.755573+00:00", "event": "Configured workbook discovered", "source": "Schedule", "schedule": "PowerPeople", "workbook": "F:\\CODEX\\Email_Automation_V2\\The power People\\PowerPeoplemail_automation_v2.xlsx"}
+{"timestamp": "2026-07-20T06:04:58.757340+00:00", "event": "Configured workbook discovered", "source": "Manual Send", "schedule": "", "workbook": "F:\\CODEX\\Email_automation\\mail_list.xlsx"}
+{"timestamp": "2026-07-20T06:04:58.771658+00:00", "event": "Workbook scanned", "workbook": "F:\\CODEX\\Email_Automation_V2\\PowerSoft\\PowerSoftmail_automation_v2.xlsx", "row_count": 9, "pending": 6, "failed": 0}
+{"timestamp": "2026-07-20T06:04:58.772815+00:00", "event": "Workbook processing completed", "workbook": "F:\\CODEX\\Email_Automation_V2\\PowerSoft\\PowerSoftmail_automation_v2.xlsx", "row_count": 9, "pending": 6, "failed": 0}
+{"timestamp": "2026-07-20T06:04:58.782207+00:00", "event": "Workbook scanned", "workbook": "F:\\CODEX\\Email_Automation_V2\\The power People\\PowerPeoplemail_automation_v2.xlsx", "row_count": 4, "pending": 0, "failed": 0}
+{"timestamp": "2026-07-20T06:04:58.783302+00:00", "event": "Workbook processing completed", "workbook": "F:\\CODEX\\Email_Automation_V2\\The power People\\PowerPeoplemail_automation_v2.xlsx", "row_count": 4, "pending": 0, "failed": 0}
+{"timestamp": "2026-07-20T06:04:58.872879+00:00", "event": "Workbook scanned", "workbook": "F:\\CODEX\\Email_automation\\mail_list.xlsx", "row_count": 378, "pending": 0, "failed": 5}
+{"timestamp": "2026-07-20T06:04:58.874033+00:00", "event": "Workbook processing completed", "workbook": "F:\\CODEX\\Email_automation\\mail_list.xlsx", "row_count": 378, "pending": 0, "failed": 5}
+{"timestamp": "2026-07-20T06:04:58.875146+00:00", "event": "Final dashboard totals", "grand_total_mail": 391, "pending": 6, "failed": 5, "workbook_count": 3}
+{"timestamp": "2026-07-20T06:04:58.876296+00:00", "event": "Final Grand Total Mail", "grand_total_mail": 391, "workbook_count": 3}
+{"timestamp": "2026-07-20T06:07:17.220105+00:00", "event": "Configured workbook discovered", "source": "Manual Send", "schedule": "", "workbook": "F:\\CODEX\\Email_automation\\mail_list.xlsx"}
+{"timestamp": "2026-07-20T06:07:17.310012+00:00", "event": "Workbook scanned", "workbook": "F:\\CODEX\\Email_automation\\mail_list.xlsx", "row_count": 378, "pending": 0, "failed": 5}
+{"timestamp": "2026-07-20T06:07:17.311126+00:00", "event": "Workbook processing completed", "workbook": "F:\\CODEX\\Email_automation\\mail_list.xlsx", "row_count": 378, "pending": 0, "failed": 5}
+{"timestamp": "2026-07-20T06:07:17.312191+00:00", "event": "Final dashboard totals", "grand_total_mail": 378, "pending": 0, "failed": 5, "workbook_count": 1}
+{"timestamp": "2026-07-20T06:07:17.313284+00:00", "event": "Final Grand Total Mail", "grand_total_mail": 378, "workbook_count": 1}
+{"timestamp": "2026-07-20T06:08:20.037074+00:00", "event": "Configured workbook discovered", "source": "Manual Send", "schedule": "", "workbook": "F:\\CODEX\\Email_automation\\mail_list.xlsx"}
+{"timestamp": "2026-07-20T06:08:20.163490+00:00", "event": "Configured workbook discovered", "source": "Manual Send", "schedule": "", "workbook": "F:\\CODEX\\Email_automation\\mail_list.xlsx"}
+{"timestamp": "2026-07-20T06:08:42.592301+00:00", "event": "Configured workbook discovered", "source": "Manual Send", "schedule": "", "workbook": "F:\\CODEX\\Email_automation\\mail_list.xlsx"}
+{"timestamp": "2026-07-20T06:08:42.717285+00:00", "event": "Configured workbook discovered", "source": "Manual Send", "schedule": "", "workbook": "F:\\CODEX\\Email_automation\\mail_list.xlsx"}
+{"timestamp": "2026-07-20T06:09:14.783232+00:00", "event": "Configured workbook discovered", "source": "Manual Send", "schedule": "", "workbook": "F:\\CODEX\\Email_automation\\mail_list.xlsx"}
+{"timestamp": "2026-07-20T06:10:09.502915+00:00", "event": "Configured workbook discovered", "source": "Manual Send", "schedule": "", "workbook": "F:\\CODEX\\Email_automation\\mail_list.xlsx"}
+{"timestamp": "2026-07-20T06:10:28.128882+00:00", "event": "Configured workbook discovered", "source": "Manual Send", "workbook": "F:/CODEX/Email_Automation_V2/The power People/PowerPeoplemail_automation_v2.xlsx"}
+{"timestamp": "2026-07-20T06:11:51.529701+00:00", "event": "Configured workbook discovered", "source": "Manual Send", "schedule": "", "workbook": "F:\\CODEX\\Email_Automation_V2\\The power People\\PowerPeoplemail_automation_v2.xlsx"}
+{"timestamp": "2026-07-20T06:11:51.531019+00:00", "event": "Configured workbook discovered", "source": "Manual Send", "schedule": "", "workbook": "F:\\CODEX\\Email_automation\\mail_list.xlsx"}
+{"timestamp": "2026-07-20T06:11:51.540506+00:00", "event": "Workbook scanned", "workbook": "F:\\CODEX\\Email_Automation_V2\\The power People\\PowerPeoplemail_automation_v2.xlsx", "row_count": 4, "pending": 0, "failed": 0}
+{"timestamp": "2026-07-20T06:11:51.541628+00:00", "event": "Workbook processing completed", "workbook": "F:\\CODEX\\Email_Automation_V2\\The power People\\PowerPeoplemail_automation_v2.xlsx", "row_count": 4, "pending": 0, "failed": 0}
+{"timestamp": "2026-07-20T06:11:51.629699+00:00", "event": "Workbook scanned", "workbook": "F:\\CODEX\\Email_automation\\mail_list.xlsx", "row_count": 378, "pending": 0, "failed": 5}
+{"timestamp": "2026-07-20T06:11:51.630807+00:00", "event": "Workbook processing completed", "workbook": "F:\\CODEX\\Email_automation\\mail_list.xlsx", "row_count": 378, "pending": 0, "failed": 5}
+{"timestamp": "2026-07-20T06:11:51.631860+00:00", "event": "Final dashboard totals", "grand_total_mail": 382, "pending": 0, "failed": 5, "workbook_count": 2}
+{"timestamp": "2026-07-20T06:11:51.632936+00:00", "event": "Final Grand Total Mail", "grand_total_mail": 382, "workbook_count": 2}
+{"timestamp": "2026-07-20T06:17:50.455264+00:00", "event": "Configured workbook discovered", "source": "Manual Send", "schedule": "", "workbook": "F:\\CODEX\\Email_Automation_V2\\The power People\\PowerPeoplemail_automation_v2.xlsx"}
+{"timestamp": "2026-07-20T06:17:50.456963+00:00", "event": "Configured workbook discovered", "source": "Manual Send", "schedule": "", "workbook": "F:\\CODEX\\Email_automation\\mail_list.xlsx"}
+{"timestamp": "2026-07-20T06:17:50.593798+00:00", "event": "Configured workbook discovered", "source": "Manual Send", "schedule": "", "workbook": "F:\\CODEX\\Email_Automation_V2\\The power People\\PowerPeoplemail_automation_v2.xlsx"}
+{"timestamp": "2026-07-20T06:17:50.595300+00:00", "event": "Configured workbook discovered", "source": "Manual Send", "schedule": "", "workbook": "F:\\CODEX\\Email_automation\\mail_list.xlsx"}
+{"timestamp": "2026-07-20T06:18:44.717103+00:00", "event": "Configured workbook discovered", "source": "Schedule", "schedule": "PowerSoft", "workbook": "F:\\CODEX\\Email_Automation_V2\\PowerSoft\\PowerSoftmail_automation_v2.xlsx"}
+{"timestamp": "2026-07-20T06:18:44.718802+00:00", "event": "Configured workbook discovered", "source": "Manual Send", "schedule": "", "workbook": "F:\\CODEX\\Email_Automation_V2\\The power People\\PowerPeoplemail_automation_v2.xlsx"}
+{"timestamp": "2026-07-20T06:18:44.720045+00:00", "event": "Configured workbook discovered", "source": "Manual Send", "schedule": "", "workbook": "F:\\CODEX\\Email_automation\\mail_list.xlsx"}
+{"timestamp": "2026-07-20T06:21:47.166581+00:00", "event": "Configured workbook discovered", "source": "Schedule", "schedule": "PowerSoft", "workbook": "F:\\CODEX\\Email_Automation_V2\\PowerSoft\\PowerSoftmail_automation_v2.xlsx"}
+{"timestamp": "2026-07-20T06:21:47.168327+00:00", "event": "Configured workbook discovered", "source": "Manual Send", "schedule": "", "workbook": "F:\\CODEX\\Email_Automation_V2\\The power People\\PowerPeoplemail_automation_v2.xlsx"}
+{"timestamp": "2026-07-20T06:21:47.169703+00:00", "event": "Configured workbook discovered", "source": "Manual Send", "schedule": "", "workbook": "F:\\CODEX\\Email_automation\\mail_list.xlsx"}
+{"timestamp": "2026-07-20T06:21:47.179882+00:00", "event": "Workbook scanned", "workbook": "F:\\CODEX\\Email_Automation_V2\\PowerSoft\\PowerSoftmail_automation_v2.xlsx", "row_count": 9, "pending": 6, "failed": 0}
+{"timestamp": "2026-07-20T06:21:47.180993+00:00", "event": "Workbook processing completed", "workbook": "F:\\CODEX\\Email_Automation_V2\\PowerSoft\\PowerSoftmail_automation_v2.xlsx", "row_count": 9, "pending": 6, "failed": 0}
+{"timestamp": "2026-07-20T06:21:47.189750+00:00", "event": "Workbook scanned", "workbook": "F:\\CODEX\\Email_Automation_V2\\The power People\\PowerPeoplemail_automation_v2.xlsx", "row_count": 4, "pending": 0, "failed": 0}
+{"timestamp": "2026-07-20T06:21:47.190840+00:00", "event": "Workbook processing completed", "workbook": "F:\\CODEX\\Email_Automation_V2\\The power People\\PowerPeoplemail_automation_v2.xlsx", "row_count": 4, "pending": 0, "failed": 0}
+{"timestamp": "2026-07-20T06:21:47.279729+00:00", "event": "Workbook scanned", "workbook": "F:\\CODEX\\Email_automation\\mail_list.xlsx", "row_count": 378, "pending": 0, "failed": 5}
+{"timestamp": "2026-07-20T06:21:47.280939+00:00", "event": "Workbook processing completed", "workbook": "F:\\CODEX\\Email_automation\\mail_list.xlsx", "row_count": 378, "pending": 0, "failed": 5}
+{"timestamp": "2026-07-20T06:21:47.282061+00:00", "event": "Final dashboard totals", "grand_total_mail": 391, "pending": 6, "failed": 5, "workbook_count": 3}
+{"timestamp": "2026-07-20T06:21:47.283180+00:00", "event": "Final Grand Total Mail", "grand_total_mail": 391, "workbook_count": 3}
+{"timestamp": "2026-07-20T06:22:38.143153+00:00", "event": "Configured workbook discovered", "source": "Schedule", "schedule": "PowerSoft", "workbook": "F:\\CODEX\\Email_Automation_V2\\PowerSoft\\PowerSoftmail_automation_v2.xlsx"}
+{"timestamp": "2026-07-20T06:22:38.147300+00:00", "event": "Configured workbook discovered", "source": "Manual Send", "schedule": "", "workbook": "F:\\CODEX\\Email_Automation_V2\\The power People\\PowerPeoplemail_automation_v2.xlsx"}
+{"timestamp": "2026-07-20T06:22:38.149978+00:00", "event": "Configured workbook discovered", "source": "Manual Send", "schedule": "", "workbook": "F:\\CODEX\\Email_automation\\mail_list.xlsx"}
+{"timestamp": "2026-07-20T06:22:38.417754+00:00", "event": "Configured workbook discovered", "source": "Schedule", "schedule": "PowerSoft", "workbook": "F:\\CODEX\\Email_Automation_V2\\PowerSoft\\PowerSoftmail_automation_v2.xlsx"}
+{"timestamp": "2026-07-20T06:22:38.419447+00:00", "event": "Configured workbook discovered", "source": "Manual Send", "schedule": "", "workbook": "F:\\CODEX\\Email_Automation_V2\\The power People\\PowerPeoplemail_automation_v2.xlsx"}
+{"timestamp": "2026-07-20T06:22:38.420704+00:00", "event": "Configured workbook discovered", "source": "Manual Send", "schedule": "", "workbook": "F:\\CODEX\\Email_automation\\mail_list.xlsx"}
+{"timestamp": "2026-07-20T06:22:56.241691+00:00", "event": "Configured workbook discovered", "source": "Schedule", "schedule": "PowerSoft", "workbook": "F:\\CODEX\\Email_Automation_V2\\PowerSoft\\PowerSoftmail_automation_v2.xlsx"}
+{"timestamp": "2026-07-20T06:22:56.243409+00:00", "event": "Configured workbook discovered", "source": "Manual Send", "schedule": "", "workbook": "F:\\CODEX\\Email_Automation_V2\\The power People\\PowerPeoplemail_automation_v2.xlsx"}
+{"timestamp": "2026-07-20T06:22:56.244722+00:00", "event": "Configured workbook discovered", "source": "Manual Send", "schedule": "", "workbook": "F:\\CODEX\\Email_automation\\mail_list.xlsx"}
+{"timestamp": "2026-07-20T06:23:06.410281+00:00", "event": "Configured workbook discovered", "source": "Manual Send", "workbook": "F:/CODEX/Email_Automation_V2/The power People/PowerPeoplemail_automation_v2.xlsx"}
+{"timestamp": "2026-07-20T06:24:04.111645+00:00", "event": "Configured workbook discovered", "source": "Schedule", "schedule": "PowerSoft", "workbook": "F:\\CODEX\\Email_Automation_V2\\PowerSoft\\PowerSoftmail_automation_v2.xlsx"}
+{"timestamp": "2026-07-20T06:24:04.113697+00:00", "event": "Configured workbook discovered", "source": "Manual Send", "schedule": "", "workbook": "F:\\CODEX\\Email_Automation_V2\\The power People\\PowerPeoplemail_automation_v2.xlsx"}
+{"timestamp": "2026-07-20T06:24:04.115544+00:00", "event": "Configured workbook discovered", "source": "Manual Send", "schedule": "", "workbook": "F:\\CODEX\\Email_automation\\mail_list.xlsx"}
+{"timestamp": "2026-07-20T06:24:04.126746+00:00", "event": "Workbook scanned", "workbook": "F:\\CODEX\\Email_Automation_V2\\PowerSoft\\PowerSoftmail_automation_v2.xlsx", "row_count": 9, "pending": 6, "failed": 0}
+{"timestamp": "2026-07-20T06:24:04.127869+00:00", "event": "Workbook processing completed", "workbook": "F:\\CODEX\\Email_Automation_V2\\PowerSoft\\PowerSoftmail_automation_v2.xlsx", "row_count": 9, "pending": 6, "failed": 0}
+{"timestamp": "2026-07-20T06:24:04.136004+00:00", "event": "Workbook scanned", "workbook": "F:\\CODEX\\Email_Automation_V2\\The power People\\PowerPeoplemail_automation_v2.xlsx", "row_count": 4, "pending": 1, "failed": 0}
+{"timestamp": "2026-07-20T06:24:04.137108+00:00", "event": "Workbook processing completed", "workbook": "F:\\CODEX\\Email_Automation_V2\\The power People\\PowerPeoplemail_automation_v2.xlsx", "row_count": 4, "pending": 1, "failed": 0}
+{"timestamp": "2026-07-20T06:24:04.227451+00:00", "event": "Workbook scanned", "workbook": "F:\\CODEX\\Email_automation\\mail_list.xlsx", "row_count": 378, "pending": 0, "failed": 5}
+{"timestamp": "2026-07-20T06:24:04.228551+00:00", "event": "Workbook processing completed", "workbook": "F:\\CODEX\\Email_automation\\mail_list.xlsx", "row_count": 378, "pending": 0, "failed": 5}
+{"timestamp": "2026-07-20T06:24:04.229742+00:00", "event": "Final dashboard totals", "grand_total_mail": 391, "pending": 7, "failed": 5, "workbook_count": 3}
+{"timestamp": "2026-07-20T06:24:04.230873+00:00", "event": "Final Grand Total Mail", "grand_total_mail": 391, "workbook_count": 3}
+{"timestamp": "2026-07-20T06:24:14.349720+00:00", "event": "Configured workbook discovered", "source": "Schedule", "schedule": "PowerSoft", "workbook": "F:\\CODEX\\Email_Automation_V2\\PowerSoft\\PowerSoftmail_automation_v2.xlsx"}
+{"timestamp": "2026-07-20T06:24:14.351438+00:00", "event": "Configured workbook discovered", "source": "Manual Send", "schedule": "", "workbook": "F:\\CODEX\\Email_Automation_V2\\The power People\\PowerPeoplemail_automation_v2.xlsx"}
+{"timestamp": "2026-07-20T06:24:14.352706+00:00", "event": "Configured workbook discovered", "source": "Manual Send", "schedule": "", "workbook": "F:\\CODEX\\Email_automation\\mail_list.xlsx"}
+{"timestamp": "2026-07-20T06:24:48.586400+00:00", "event": "Configured workbook discovered", "source": "Schedule", "schedule": "PowerSoft", "workbook": "F:\\CODEX\\Email_Automation_V2\\PowerSoft\\PowerSoftmail_automation_v2.xlsx"}
+{"timestamp": "2026-07-20T06:24:48.588078+00:00", "event": "Configured workbook discovered", "source": "Manual Send", "schedule": "", "workbook": "F:\\CODEX\\Email_Automation_V2\\The power People\\PowerPeoplemail_automation_v2.xlsx"}
+{"timestamp": "2026-07-20T06:24:48.589326+00:00", "event": "Configured workbook discovered", "source": "Manual Send", "schedule": "", "workbook": "F:\\CODEX\\Email_automation\\mail_list.xlsx"}
+{"timestamp": "2026-07-20T06:24:59.558950+00:00", "event": "Configured workbook discovered", "source": "Manual Send", "workbook": "F:/CODEX/Email_Automation_V2/The power People/PowerPeoplemail_automation_v2.xlsx"}
+{"timestamp": "2026-07-20T06:26:18.718040+00:00", "event": "Configured workbook discovered", "source": "Schedule", "schedule": "PowerSoft", "workbook": "F:\\CODEX\\Email_Automation_V2\\PowerSoft\\PowerSoftmail_automation_v2.xlsx"}
+{"timestamp": "2026-07-20T06:26:18.719851+00:00", "event": "Configured workbook discovered", "source": "Manual Send", "schedule": "", "workbook": "F:\\CODEX\\Email_Automation_V2\\The power People\\PowerPeoplemail_automation_v2.xlsx"}
+{"timestamp": "2026-07-20T06:26:18.721201+00:00", "event": "Configured workbook discovered", "source": "Manual Send", "schedule": "", "workbook": "F:\\CODEX\\Email_automation\\mail_list.xlsx"}
+{"timestamp": "2026-07-20T06:26:18.738695+00:00", "event": "Workbook scanned", "workbook": "F:\\CODEX\\Email_Automation_V2\\PowerSoft\\PowerSoftmail_automation_v2.xlsx", "row_count": 9, "pending": 6, "failed": 0}
+{"timestamp": "2026-07-20T06:26:18.739792+00:00", "event": "Workbook processing completed", "workbook": "F:\\CODEX\\Email_Automation_V2\\PowerSoft\\PowerSoftmail_automation_v2.xlsx", "row_count": 9, "pending": 6, "failed": 0}
+{"timestamp": "2026-07-20T06:26:18.748697+00:00", "event": "Workbook scanned", "workbook": "F:\\CODEX\\Email_Automation_V2\\The power People\\PowerPeoplemail_automation_v2.xlsx", "row_count": 4, "pending": 1, "failed": 0}
+{"timestamp": "2026-07-20T06:26:18.749807+00:00", "event": "Workbook processing completed", "workbook": "F:\\CODEX\\Email_Automation_V2\\The power People\\PowerPeoplemail_automation_v2.xlsx", "row_count": 4, "pending": 1, "failed": 0}
+{"timestamp": "2026-07-20T06:26:18.839448+00:00", "event": "Workbook scanned", "workbook": "F:\\CODEX\\Email_automation\\mail_list.xlsx", "row_count": 378, "pending": 0, "failed": 5}
+{"timestamp": "2026-07-20T06:26:18.840582+00:00", "event": "Workbook processing completed", "workbook": "F:\\CODEX\\Email_automation\\mail_list.xlsx", "row_count": 378, "pending": 0, "failed": 5}
+{"timestamp": "2026-07-20T06:26:18.841698+00:00", "event": "Final dashboard totals", "grand_total_mail": 391, "pending": 7, "failed": 5, "workbook_count": 3}
+{"timestamp": "2026-07-20T06:26:18.842764+00:00", "event": "Final Grand Total Mail", "grand_total_mail": 391, "workbook_count": 3}
+{"timestamp": "2026-07-20T06:26:36.722324+00:00", "event": "Configured workbook discovered", "source": "Schedule", "schedule": "PowerSoft", "workbook": "F:\\CODEX\\Email_Automation_V2\\PowerSoft\\PowerSoftmail_automation_v2.xlsx"}
+{"timestamp": "2026-07-20T06:26:36.724129+00:00", "event": "Configured workbook discovered", "source": "Manual Send", "schedule": "", "workbook": "F:\\CODEX\\Email_Automation_V2\\The power People\\PowerPeoplemail_automation_v2.xlsx"}
+{"timestamp": "2026-07-20T06:26:36.725396+00:00", "event": "Configured workbook discovered", "source": "Manual Send", "schedule": "", "workbook": "F:\\CODEX\\Email_automation\\mail_list.xlsx"}
+{"timestamp": "2026-07-20T06:28:40.992778+00:00", "event": "Configured workbook discovered", "source": "Manual Send", "schedule": "", "workbook": "F:\\CODEX\\Email_Automation_V2\\The power People\\PowerPeoplemail_automation_v2.xlsx"}
+{"timestamp": "2026-07-20T06:28:40.994072+00:00", "event": "Configured workbook discovered", "source": "Manual Send", "schedule": "", "workbook": "F:\\CODEX\\Email_automation\\mail_list.xlsx"}
+{"timestamp": "2026-07-20T06:28:41.003057+00:00", "event": "Workbook scanned", "workbook": "F:\\CODEX\\Email_Automation_V2\\The power People\\PowerPeoplemail_automation_v2.xlsx", "row_count": 4, "pending": 1, "failed": 0}
+{"timestamp": "2026-07-20T06:28:41.004144+00:00", "event": "Workbook processing completed", "workbook": "F:\\CODEX\\Email_Automation_V2\\The power People\\PowerPeoplemail_automation_v2.xlsx", "row_count": 4, "pending": 1, "failed": 0}
+{"timestamp": "2026-07-20T06:28:41.094464+00:00", "event": "Workbook scanned", "workbook": "F:\\CODEX\\Email_automation\\mail_list.xlsx", "row_count": 378, "pending": 0, "failed": 5}
+{"timestamp": "2026-07-20T06:28:41.095591+00:00", "event": "Workbook processing completed", "workbook": "F:\\CODEX\\Email_automation\\mail_list.xlsx", "row_count": 378, "pending": 0, "failed": 5}
+{"timestamp": "2026-07-20T06:28:41.096669+00:00", "event": "Final dashboard totals", "grand_total_mail": 382, "pending": 1, "failed": 5, "workbook_count": 2}
+{"timestamp": "2026-07-20T06:28:41.097738+00:00", "event": "Final Grand Total Mail", "grand_total_mail": 382, "workbook_count": 2}
+{"timestamp": "2026-07-20T06:28:57.452356+00:00", "event": "Configured workbook discovered", "source": "Manual Send", "schedule": "", "workbook": "F:\\CODEX\\Email_Automation_V2\\The power People\\PowerPeoplemail_automation_v2.xlsx"}
+{"timestamp": "2026-07-20T06:28:57.453655+00:00", "event": "Configured workbook discovered", "source": "Manual Send", "schedule": "", "workbook": "F:\\CODEX\\Email_automation\\mail_list.xlsx"}
+{"timestamp": "2026-07-20T06:30:52.894128+00:00", "event": "Configured workbook discovered", "source": "Manual Send", "schedule": "", "workbook": "F:\\CODEX\\Email_Automation_V2\\The power People\\PowerPeoplemail_automation_v2.xlsx"}
+{"timestamp": "2026-07-20T06:30:52.895497+00:00", "event": "Configured workbook discovered", "source": "Manual Send", "schedule": "", "workbook": "F:\\CODEX\\Email_automation\\mail_list.xlsx"}
+{"timestamp": "2026-07-20T06:31:00.707902+00:00", "event": "Configured workbook discovered", "source": "Manual Send", "workbook": "F:/CODEX/Email_Automation_V2/PowerSoft/PowerSoftmail_automation_v2.xlsx"}
+{"timestamp": "2026-07-20T06:32:15.128531+00:00", "event": "Configured workbook discovered", "source": "Manual Send", "schedule": "", "workbook": "F:\\CODEX\\Email_Automation_V2\\PowerSoft\\PowerSoftmail_automation_v2.xlsx"}
+{"timestamp": "2026-07-20T06:32:15.129865+00:00", "event": "Configured workbook discovered", "source": "Manual Send", "schedule": "", "workbook": "F:\\CODEX\\Email_automation\\mail_list.xlsx"}
+{"timestamp": "2026-07-20T06:32:15.140017+00:00", "event": "Workbook scanned", "workbook": "F:\\CODEX\\Email_Automation_V2\\PowerSoft\\PowerSoftmail_automation_v2.xlsx", "row_count": 9, "pending": 6, "failed": 0}
+{"timestamp": "2026-07-20T06:32:15.141081+00:00", "event": "Workbook processing completed", "workbook": "F:\\CODEX\\Email_Automation_V2\\PowerSoft\\PowerSoftmail_automation_v2.xlsx", "row_count": 9, "pending": 6, "failed": 0}
+{"timestamp": "2026-07-20T06:32:15.232618+00:00", "event": "Workbook scanned", "workbook": "F:\\CODEX\\Email_automation\\mail_list.xlsx", "row_count": 378, "pending": 0, "failed": 5}
+{"timestamp": "2026-07-20T06:32:15.233727+00:00", "event": "Workbook processing completed", "workbook": "F:\\CODEX\\Email_automation\\mail_list.xlsx", "row_count": 378, "pending": 0, "failed": 5}
+{"timestamp": "2026-07-20T06:32:15.234802+00:00", "event": "Final dashboard totals", "grand_total_mail": 387, "pending": 6, "failed": 5, "workbook_count": 2}
+{"timestamp": "2026-07-20T06:32:15.235859+00:00", "event": "Final Grand Total Mail", "grand_total_mail": 387, "workbook_count": 2}
+{"timestamp": "2026-07-20T06:34:34.243275+00:00", "event": "Configured workbook discovered", "source": "Schedule", "schedule": "powerSoft", "workbook": "F:\\CODEX\\Email_Automation_V2\\PowerSoft\\PowerSoftmail_automation_v2.xlsx"}
+{"timestamp": "2026-07-20T06:34:34.244983+00:00", "event": "Duplicate workbook skipped", "source": "Manual Send", "schedule": "", "workbook": "F:\\CODEX\\Email_Automation_V2\\PowerSoft\\PowerSoftmail_automation_v2.xlsx", "reason": "Duplicate workbook path"}
+{"timestamp": "2026-07-20T06:34:34.246432+00:00", "event": "Configured workbook discovered", "source": "Manual Send", "schedule": "", "workbook": "F:\\CODEX\\Email_automation\\mail_list.xlsx"}
+{"timestamp": "2026-07-20T06:34:34.256952+00:00", "event": "Workbook scanned", "workbook": "F:\\CODEX\\Email_Automation_V2\\PowerSoft\\PowerSoftmail_automation_v2.xlsx", "row_count": 9, "pending": 6, "failed": 0}
+{"timestamp": "2026-07-20T06:34:34.258133+00:00", "event": "Workbook processing completed", "workbook": "F:\\CODEX\\Email_Automation_V2\\PowerSoft\\PowerSoftmail_automation_v2.xlsx", "row_count": 9, "pending": 6, "failed": 0}
+{"timestamp": "2026-07-20T06:34:34.347927+00:00", "event": "Workbook scanned", "workbook": "F:\\CODEX\\Email_automation\\mail_list.xlsx", "row_count": 378, "pending": 0, "failed": 5}
+{"timestamp": "2026-07-20T06:34:34.349044+00:00", "event": "Workbook processing completed", "workbook": "F:\\CODEX\\Email_automation\\mail_list.xlsx", "row_count": 378, "pending": 0, "failed": 5}
+{"timestamp": "2026-07-20T06:34:34.350124+00:00", "event": "Final dashboard totals", "grand_total_mail": 387, "pending": 6, "failed": 5, "workbook_count": 2}
+{"timestamp": "2026-07-20T06:34:34.351205+00:00", "event": "Final Grand Total Mail", "grand_total_mail": 387, "workbook_count": 2}
+{"timestamp": "2026-07-20T06:36:34.288227+00:00", "event": "Configured workbook discovered", "source": "Schedule", "schedule": "powerSoft", "workbook": "F:\\CODEX\\Email_Automation_V2\\PowerSoft\\PowerSoftmail_automation_v2.xlsx"}
+{"timestamp": "2026-07-20T06:36:34.290105+00:00", "event": "Duplicate workbook skipped", "source": "Manual Send", "schedule": "", "workbook": "F:\\CODEX\\Email_Automation_V2\\PowerSoft\\PowerSoftmail_automation_v2.xlsx", "reason": "Duplicate workbook path"}
+{"timestamp": "2026-07-20T06:36:34.291439+00:00", "event": "Configured workbook discovered", "source": "Manual Send", "schedule": "", "workbook": "F:\\CODEX\\Email_automation\\mail_list.xlsx"}
+{"timestamp": "2026-07-20T06:38:02.316651+00:00", "event": "Configured workbook discovered", "source": "Schedule", "schedule": "powerSoft", "workbook": "F:\\CODEX\\Email_Automation_V2\\PowerSoft\\PowerSoftmail_automation_v2.xlsx"}
+{"timestamp": "2026-07-20T06:38:02.318468+00:00", "event": "Duplicate workbook skipped", "source": "Manual Send", "schedule": "", "workbook": "F:\\CODEX\\Email_Automation_V2\\PowerSoft\\PowerSoftmail_automation_v2.xlsx", "reason": "Duplicate workbook path"}
+{"timestamp": "2026-07-20T06:38:02.319741+00:00", "event": "Configured workbook discovered", "source": "Manual Send", "schedule": "", "workbook": "F:\\CODEX\\Email_automation\\mail_list.xlsx"}
+{"timestamp": "2026-07-20T06:44:05.549144+00:00", "event": "Configured workbook discovered", "source": "Schedule", "schedule": "Schedule", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmp_2ou1m2o\\scheduled.xlsx"}
+{"timestamp": "2026-07-20T06:44:05.550300+00:00", "event": "Configured workbook discovered", "source": "Manual Send", "schedule": "", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmp_2ou1m2o\\manual.xlsx"}
+{"timestamp": "2026-07-20T06:44:05.551254+00:00", "event": "Configured workbook discovered", "source": "Schedule", "schedule": "Schedule", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmp_2ou1m2o\\scheduled.xlsx"}
+{"timestamp": "2026-07-20T06:44:05.552156+00:00", "event": "Configured workbook discovered", "source": "Schedule", "schedule": "Schedule", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmp_2ou1m2o\\scheduled.xlsx"}
+{"timestamp": "2026-07-20T06:44:05.559243+00:00", "event": "Workbook scanned", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmp_2ou1m2o\\scheduled.xlsx", "row_count": 3, "pending": 1, "failed": 1}
+{"timestamp": "2026-07-20T06:44:05.560490+00:00", "event": "Workbook processing completed", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmp_2ou1m2o\\scheduled.xlsx", "row_count": 3, "pending": 1, "failed": 1}
+{"timestamp": "2026-07-20T06:44:05.561444+00:00", "event": "Final dashboard totals", "grand_total_mail": 3, "pending": 1, "failed": 1, "workbook_count": 1}
+{"timestamp": "2026-07-20T06:44:05.562256+00:00", "event": "Final Grand Total Mail", "grand_total_mail": 3, "workbook_count": 1}
+{"timestamp": "2026-07-20T06:44:05.573362+00:00", "event": "Configured workbook discovered", "source": "Manual Send", "schedule": "", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmp1hj5c_4u\\manual.xlsx"}
+{"timestamp": "2026-07-20T06:44:05.574055+00:00", "event": "Final dashboard totals", "grand_total_mail": 0, "pending": 0, "failed": 0, "workbook_count": 0}
+{"timestamp": "2026-07-20T06:44:05.574796+00:00", "event": "Final Grand Total Mail", "grand_total_mail": 0, "workbook_count": 0}
+{"timestamp": "2026-07-20T06:44:05.589158+00:00", "event": "Configured workbook discovered", "source": "Schedule", "schedule": "A", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmpc6byvnzh\\first.xlsx"}
+{"timestamp": "2026-07-20T06:44:05.590043+00:00", "event": "Configured workbook discovered", "source": "Schedule", "schedule": "B", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmpc6byvnzh\\second.xlsx"}
+{"timestamp": "2026-07-20T06:44:05.595229+00:00", "event": "Workbook scanned", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmpc6byvnzh\\first.xlsx", "row_count": 3, "pending": 1, "failed": 1}
+{"timestamp": "2026-07-20T06:44:05.596338+00:00", "event": "Workbook processing completed", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmpc6byvnzh\\first.xlsx", "row_count": 3, "pending": 1, "failed": 1}
+{"timestamp": "2026-07-20T06:44:05.601662+00:00", "event": "Workbook scanned", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmpc6byvnzh\\second.xlsx", "row_count": 3, "pending": 2, "failed": 1}
+{"timestamp": "2026-07-20T06:44:05.602410+00:00", "event": "Workbook processing completed", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmpc6byvnzh\\second.xlsx", "row_count": 3, "pending": 2, "failed": 1}
+{"timestamp": "2026-07-20T06:44:05.603095+00:00", "event": "Final dashboard totals", "grand_total_mail": 6, "pending": 3, "failed": 2, "workbook_count": 2}
+{"timestamp": "2026-07-20T06:44:05.603754+00:00", "event": "Final Grand Total Mail", "grand_total_mail": 6, "workbook_count": 2}
+{"timestamp": "2026-07-20T06:44:05.613772+00:00", "event": "Configured workbook discovered", "source": "Schedule", "schedule": "One", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmp21d2gopv\\one.xlsx"}
+{"timestamp": "2026-07-20T06:44:05.618626+00:00", "event": "Workbook scanned", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmp21d2gopv\\one.xlsx", "row_count": 4, "pending": 2, "failed": 1}
+{"timestamp": "2026-07-20T06:44:05.619382+00:00", "event": "Workbook processing completed", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmp21d2gopv\\one.xlsx", "row_count": 4, "pending": 2, "failed": 1}
+{"timestamp": "2026-07-20T06:44:05.620108+00:00", "event": "Final dashboard totals", "grand_total_mail": 4, "pending": 2, "failed": 1, "workbook_count": 1}
+{"timestamp": "2026-07-20T06:44:05.620784+00:00", "event": "Final Grand Total Mail", "grand_total_mail": 4, "workbook_count": 1}
+{"timestamp": "2026-07-20T06:44:05.636502+00:00", "event": "Configured workbook discovered", "source": "Schedule", "schedule": "Active", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmp5lac5x2s\\active.xlsx"}
+{"timestamp": "2026-07-20T06:44:05.637432+00:00", "event": "Duplicate workbook skipped", "source": "Schedule", "schedule": "Duplicate", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmp5lac5x2s\\active.xlsx", "reason": "Duplicate workbook path"}
+{"timestamp": "2026-07-20T06:44:05.638108+00:00", "event": "Workbook skipped", "source": "Schedule", "schedule": "Disabled", "reason": "Schedule disabled"}
+{"timestamp": "2026-07-20T06:44:05.639100+00:00", "event": "Missing workbook skipped", "source": "Schedule", "schedule": "Missing", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmp5lac5x2s\\missing.xlsx", "reason": "Workbook missing"}
+{"timestamp": "2026-07-20T06:44:05.639774+00:00", "event": "Workbook skipped", "source": "Schedule", "schedule": "Empty", "reason": "Empty workbook path"}
+{"timestamp": "2026-07-20T06:44:05.640703+00:00", "event": "Configured workbook discovered", "source": "Schedule", "schedule": "Active", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmp5lac5x2s\\active.xlsx"}
+{"timestamp": "2026-07-20T06:44:05.642558+00:00", "event": "Duplicate workbook skipped", "source": "Schedule", "schedule": "Duplicate", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmp5lac5x2s\\active.xlsx", "reason": "Duplicate workbook path"}
+{"timestamp": "2026-07-20T06:44:05.643595+00:00", "event": "Workbook skipped", "source": "Schedule", "schedule": "Disabled", "reason": "Schedule disabled"}
+{"timestamp": "2026-07-20T06:44:05.644711+00:00", "event": "Missing workbook skipped", "source": "Schedule", "schedule": "Missing", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmp5lac5x2s\\missing.xlsx", "reason": "Workbook missing"}
+{"timestamp": "2026-07-20T06:44:05.645439+00:00", "event": "Workbook skipped", "source": "Schedule", "schedule": "Empty", "reason": "Empty workbook path"}
+{"timestamp": "2026-07-20T06:44:05.650146+00:00", "event": "Workbook scanned", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmp5lac5x2s\\active.xlsx", "row_count": 2, "pending": 1, "failed": 1}
+{"timestamp": "2026-07-20T06:44:05.650847+00:00", "event": "Workbook processing completed", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmp5lac5x2s\\active.xlsx", "row_count": 2, "pending": 1, "failed": 1}
+{"timestamp": "2026-07-20T06:44:05.651574+00:00", "event": "Final dashboard totals", "grand_total_mail": 2, "pending": 1, "failed": 1, "workbook_count": 1}
+{"timestamp": "2026-07-20T06:44:05.652229+00:00", "event": "Final Grand Total Mail", "grand_total_mail": 2, "workbook_count": 1}
+{"timestamp": "2026-07-20T06:44:16.122401+00:00", "event": "Configured workbook discovered", "source": "Schedule", "schedule": "Schedule", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmpj7_s0vzo\\scheduled.xlsx"}
+{"timestamp": "2026-07-20T06:44:16.123503+00:00", "event": "Configured workbook discovered", "source": "Manual Send", "schedule": "", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmpj7_s0vzo\\manual.xlsx"}
+{"timestamp": "2026-07-20T06:44:16.124629+00:00", "event": "Configured workbook discovered", "source": "Schedule", "schedule": "Schedule", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmpj7_s0vzo\\scheduled.xlsx"}
+{"timestamp": "2026-07-20T06:44:16.127282+00:00", "event": "Configured workbook discovered", "source": "Schedule", "schedule": "Schedule", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmpj7_s0vzo\\scheduled.xlsx"}
+{"timestamp": "2026-07-20T06:44:16.133246+00:00", "event": "Workbook scanned", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmpj7_s0vzo\\scheduled.xlsx", "row_count": 3, "pending": 1, "failed": 1}
+{"timestamp": "2026-07-20T06:44:16.133982+00:00", "event": "Workbook processing completed", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmpj7_s0vzo\\scheduled.xlsx", "row_count": 3, "pending": 1, "failed": 1}
+{"timestamp": "2026-07-20T06:44:16.134687+00:00", "event": "Final dashboard totals", "grand_total_mail": 3, "pending": 1, "failed": 1, "workbook_count": 1}
+{"timestamp": "2026-07-20T06:44:16.135373+00:00", "event": "Final Grand Total Mail", "grand_total_mail": 3, "workbook_count": 1}
+{"timestamp": "2026-07-20T06:44:16.148446+00:00", "event": "Configured workbook discovered", "source": "Manual Send", "schedule": "", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmpzqaw3rul\\manual.xlsx"}
+{"timestamp": "2026-07-20T06:44:16.149197+00:00", "event": "Final dashboard totals", "grand_total_mail": 0, "pending": 0, "failed": 0, "workbook_count": 0}
+{"timestamp": "2026-07-20T06:44:16.149896+00:00", "event": "Final Grand Total Mail", "grand_total_mail": 0, "workbook_count": 0}
+{"timestamp": "2026-07-20T06:44:16.167262+00:00", "event": "Configured workbook discovered", "source": "Schedule", "schedule": "A", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmpanit97pw\\first.xlsx"}
+{"timestamp": "2026-07-20T06:44:16.168350+00:00", "event": "Configured workbook discovered", "source": "Schedule", "schedule": "B", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmpanit97pw\\second.xlsx"}
+{"timestamp": "2026-07-20T06:44:16.173794+00:00", "event": "Workbook scanned", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmpanit97pw\\first.xlsx", "row_count": 3, "pending": 1, "failed": 1}
+{"timestamp": "2026-07-20T06:44:16.175496+00:00", "event": "Workbook processing completed", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmpanit97pw\\first.xlsx", "row_count": 3, "pending": 1, "failed": 1}
+{"timestamp": "2026-07-20T06:44:16.182224+00:00", "event": "Workbook scanned", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmpanit97pw\\second.xlsx", "row_count": 3, "pending": 2, "failed": 1}
+{"timestamp": "2026-07-20T06:44:16.183230+00:00", "event": "Workbook processing completed", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmpanit97pw\\second.xlsx", "row_count": 3, "pending": 2, "failed": 1}
+{"timestamp": "2026-07-20T06:44:16.184031+00:00", "event": "Final dashboard totals", "grand_total_mail": 6, "pending": 3, "failed": 2, "workbook_count": 2}
+{"timestamp": "2026-07-20T06:44:16.184751+00:00", "event": "Final Grand Total Mail", "grand_total_mail": 6, "workbook_count": 2}
+{"timestamp": "2026-07-20T06:44:16.195253+00:00", "event": "Configured workbook discovered", "source": "Schedule", "schedule": "One", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmpk_mupoje\\one.xlsx"}
+{"timestamp": "2026-07-20T06:44:16.200586+00:00", "event": "Workbook scanned", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmpk_mupoje\\one.xlsx", "row_count": 4, "pending": 2, "failed": 1}
+{"timestamp": "2026-07-20T06:44:16.201398+00:00", "event": "Workbook processing completed", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmpk_mupoje\\one.xlsx", "row_count": 4, "pending": 2, "failed": 1}
+{"timestamp": "2026-07-20T06:44:16.202168+00:00", "event": "Final dashboard totals", "grand_total_mail": 4, "pending": 2, "failed": 1, "workbook_count": 1}
+{"timestamp": "2026-07-20T06:44:16.202923+00:00", "event": "Final Grand Total Mail", "grand_total_mail": 4, "workbook_count": 1}
+{"timestamp": "2026-07-20T06:44:16.218643+00:00", "event": "Configured workbook discovered", "source": "Schedule", "schedule": "Active", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmpm5efqwfv\\active.xlsx"}
+{"timestamp": "2026-07-20T06:44:16.219568+00:00", "event": "Duplicate workbook skipped", "source": "Schedule", "schedule": "Duplicate", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmpm5efqwfv\\active.xlsx", "reason": "Duplicate workbook path"}
+{"timestamp": "2026-07-20T06:44:16.220257+00:00", "event": "Workbook skipped", "source": "Schedule", "schedule": "Disabled", "reason": "Schedule disabled"}
+{"timestamp": "2026-07-20T06:44:16.221252+00:00", "event": "Missing workbook skipped", "source": "Schedule", "schedule": "Missing", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmpm5efqwfv\\missing.xlsx", "reason": "Workbook missing"}
+{"timestamp": "2026-07-20T06:44:16.221941+00:00", "event": "Workbook skipped", "source": "Schedule", "schedule": "Empty", "reason": "Empty workbook path"}
+{"timestamp": "2026-07-20T06:44:16.222893+00:00", "event": "Configured workbook discovered", "source": "Schedule", "schedule": "Active", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmpm5efqwfv\\active.xlsx"}
+{"timestamp": "2026-07-20T06:44:16.223774+00:00", "event": "Duplicate workbook skipped", "source": "Schedule", "schedule": "Duplicate", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmpm5efqwfv\\active.xlsx", "reason": "Duplicate workbook path"}
+{"timestamp": "2026-07-20T06:44:16.224471+00:00", "event": "Workbook skipped", "source": "Schedule", "schedule": "Disabled", "reason": "Schedule disabled"}
+{"timestamp": "2026-07-20T06:44:16.226981+00:00", "event": "Missing workbook skipped", "source": "Schedule", "schedule": "Missing", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmpm5efqwfv\\missing.xlsx", "reason": "Workbook missing"}
+{"timestamp": "2026-07-20T06:44:16.227923+00:00", "event": "Workbook skipped", "source": "Schedule", "schedule": "Empty", "reason": "Empty workbook path"}
+{"timestamp": "2026-07-20T06:44:16.233250+00:00", "event": "Workbook scanned", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmpm5efqwfv\\active.xlsx", "row_count": 2, "pending": 1, "failed": 1}
+{"timestamp": "2026-07-20T06:44:16.234023+00:00", "event": "Workbook processing completed", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmpm5efqwfv\\active.xlsx", "row_count": 2, "pending": 1, "failed": 1}
+{"timestamp": "2026-07-20T06:44:16.234755+00:00", "event": "Final dashboard totals", "grand_total_mail": 2, "pending": 1, "failed": 1, "workbook_count": 1}
+{"timestamp": "2026-07-20T06:44:16.235749+00:00", "event": "Final Grand Total Mail", "grand_total_mail": 2, "workbook_count": 1}
+{"timestamp": "2026-07-20T06:48:41.820522+00:00", "event": "Configured workbook discovered", "source": "Schedule", "schedule": "powerSoft", "workbook": "F:\\CODEX\\Email_Automation_V2\\PowerSoft\\PowerSoftmail_automation_v2.xlsx"}
+{"timestamp": "2026-07-20T06:48:41.831819+00:00", "event": "Workbook scanned", "workbook": "F:\\CODEX\\Email_Automation_V2\\PowerSoft\\PowerSoftmail_automation_v2.xlsx", "row_count": 9, "pending": 6, "failed": 0}
+{"timestamp": "2026-07-20T06:48:41.833020+00:00", "event": "Workbook processing completed", "workbook": "F:\\CODEX\\Email_Automation_V2\\PowerSoft\\PowerSoftmail_automation_v2.xlsx", "row_count": 9, "pending": 6, "failed": 0}
+{"timestamp": "2026-07-20T06:48:41.834132+00:00", "event": "Final dashboard totals", "grand_total_mail": 9, "pending": 6, "failed": 0, "workbook_count": 1}
+{"timestamp": "2026-07-20T06:48:41.835211+00:00", "event": "Final Grand Total Mail", "grand_total_mail": 9, "workbook_count": 1}
+{"timestamp": "2026-07-20T06:51:34.219876+00:00", "event": "Configured workbook discovered", "source": "Schedule", "schedule": "powerSoft", "workbook": "F:\\CODEX\\Email_Automation_V2\\PowerSoft\\PowerSoftmail_automation_v2.xlsx"}
+{"timestamp": "2026-07-20T06:51:34.221547+00:00", "event": "Duplicate workbook skipped", "source": "Manual Send", "schedule": "", "workbook": "F:\\CODEX\\Email_Automation_V2\\PowerSoft\\PowerSoftmail_automation_v2.xlsx", "reason": "Duplicate workbook path"}
+{"timestamp": "2026-07-20T06:51:34.222823+00:00", "event": "Configured workbook discovered", "source": "Manual Send", "schedule": "", "workbook": "F:\\CODEX\\Email_automation\\mail_list.xlsx"}
+{"timestamp": "2026-07-20T09:08:59.816453+00:00", "event": "Configured workbook discovered", "source": "Schedule", "schedule": "Schedule", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmpcjvz3gxw\\scheduled.xlsx"}
+{"timestamp": "2026-07-20T09:08:59.817599+00:00", "event": "Configured workbook discovered", "source": "Manual Send", "schedule": "", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmpcjvz3gxw\\manual.xlsx"}
+{"timestamp": "2026-07-20T09:08:59.819273+00:00", "event": "Configured workbook discovered", "source": "Schedule", "schedule": "Schedule", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmpcjvz3gxw\\scheduled.xlsx"}
+{"timestamp": "2026-07-20T09:08:59.820517+00:00", "event": "Configured workbook discovered", "source": "Schedule", "schedule": "Schedule", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmpcjvz3gxw\\scheduled.xlsx"}
+{"timestamp": "2026-07-20T09:08:59.826241+00:00", "event": "Workbook scanned", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmpcjvz3gxw\\scheduled.xlsx", "row_count": 3, "pending": 1, "failed": 1}
+{"timestamp": "2026-07-20T09:08:59.826920+00:00", "event": "Workbook processing completed", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmpcjvz3gxw\\scheduled.xlsx", "row_count": 3, "pending": 1, "failed": 1}
+{"timestamp": "2026-07-20T09:08:59.827580+00:00", "event": "Final dashboard totals", "grand_total_mail": 3, "pending": 1, "failed": 1, "workbook_count": 1}
+{"timestamp": "2026-07-20T09:08:59.828230+00:00", "event": "Final Grand Total Mail", "grand_total_mail": 3, "workbook_count": 1}
+{"timestamp": "2026-07-20T09:08:59.840169+00:00", "event": "Configured workbook discovered", "source": "Manual Send", "schedule": "", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmpkl_4rr4k\\manual.xlsx"}
+{"timestamp": "2026-07-20T09:08:59.840861+00:00", "event": "Final dashboard totals", "grand_total_mail": 0, "pending": 0, "failed": 0, "workbook_count": 0}
+{"timestamp": "2026-07-20T09:08:59.841508+00:00", "event": "Final Grand Total Mail", "grand_total_mail": 0, "workbook_count": 0}
+{"timestamp": "2026-07-20T09:08:59.857035+00:00", "event": "Configured workbook discovered", "source": "Schedule", "schedule": "A", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmp8po8ieq_\\first.xlsx"}
+{"timestamp": "2026-07-20T09:08:59.858179+00:00", "event": "Configured workbook discovered", "source": "Schedule", "schedule": "B", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmp8po8ieq_\\second.xlsx"}
+{"timestamp": "2026-07-20T09:08:59.863327+00:00", "event": "Workbook scanned", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmp8po8ieq_\\first.xlsx", "row_count": 3, "pending": 1, "failed": 1}
+{"timestamp": "2026-07-20T09:08:59.864123+00:00", "event": "Workbook processing completed", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmp8po8ieq_\\first.xlsx", "row_count": 3, "pending": 1, "failed": 1}
+{"timestamp": "2026-07-20T09:08:59.869965+00:00", "event": "Workbook scanned", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmp8po8ieq_\\second.xlsx", "row_count": 3, "pending": 2, "failed": 1}
+{"timestamp": "2026-07-20T09:08:59.870750+00:00", "event": "Workbook processing completed", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmp8po8ieq_\\second.xlsx", "row_count": 3, "pending": 2, "failed": 1}
+{"timestamp": "2026-07-20T09:08:59.871468+00:00", "event": "Final dashboard totals", "grand_total_mail": 6, "pending": 3, "failed": 2, "workbook_count": 2}
+{"timestamp": "2026-07-20T09:08:59.872205+00:00", "event": "Final Grand Total Mail", "grand_total_mail": 6, "workbook_count": 2}
+{"timestamp": "2026-07-20T09:08:59.881094+00:00", "event": "Configured workbook discovered", "source": "Schedule", "schedule": "One", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmpfp75cie9\\one.xlsx"}
+{"timestamp": "2026-07-20T09:08:59.887150+00:00", "event": "Workbook scanned", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmpfp75cie9\\one.xlsx", "row_count": 4, "pending": 2, "failed": 1}
+{"timestamp": "2026-07-20T09:08:59.887891+00:00", "event": "Workbook processing completed", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmpfp75cie9\\one.xlsx", "row_count": 4, "pending": 2, "failed": 1}
+{"timestamp": "2026-07-20T09:08:59.888589+00:00", "event": "Final dashboard totals", "grand_total_mail": 4, "pending": 2, "failed": 1, "workbook_count": 1}
+{"timestamp": "2026-07-20T09:08:59.889316+00:00", "event": "Final Grand Total Mail", "grand_total_mail": 4, "workbook_count": 1}
+{"timestamp": "2026-07-20T09:08:59.905754+00:00", "event": "Configured workbook discovered", "source": "Schedule", "schedule": "Active", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmpezkpu_jn\\active.xlsx"}
+{"timestamp": "2026-07-20T09:08:59.906739+00:00", "event": "Duplicate workbook skipped", "source": "Schedule", "schedule": "Duplicate", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmpezkpu_jn\\active.xlsx", "reason": "Duplicate workbook path"}
+{"timestamp": "2026-07-20T09:08:59.907566+00:00", "event": "Workbook skipped", "source": "Schedule", "schedule": "Disabled", "reason": "Schedule disabled"}
+{"timestamp": "2026-07-20T09:08:59.908837+00:00", "event": "Missing workbook skipped", "source": "Schedule", "schedule": "Missing", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmpezkpu_jn\\missing.xlsx", "reason": "Workbook missing"}
+{"timestamp": "2026-07-20T09:08:59.909713+00:00", "event": "Workbook skipped", "source": "Schedule", "schedule": "Empty", "reason": "Empty workbook path"}
+{"timestamp": "2026-07-20T09:08:59.910709+00:00", "event": "Configured workbook discovered", "source": "Schedule", "schedule": "Active", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmpezkpu_jn\\active.xlsx"}
+{"timestamp": "2026-07-20T09:08:59.911630+00:00", "event": "Duplicate workbook skipped", "source": "Schedule", "schedule": "Duplicate", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmpezkpu_jn\\active.xlsx", "reason": "Duplicate workbook path"}
+{"timestamp": "2026-07-20T09:08:59.912343+00:00", "event": "Workbook skipped", "source": "Schedule", "schedule": "Disabled", "reason": "Schedule disabled"}
+{"timestamp": "2026-07-20T09:08:59.913372+00:00", "event": "Missing workbook skipped", "source": "Schedule", "schedule": "Missing", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmpezkpu_jn\\missing.xlsx", "reason": "Workbook missing"}
+{"timestamp": "2026-07-20T09:08:59.914190+00:00", "event": "Workbook skipped", "source": "Schedule", "schedule": "Empty", "reason": "Empty workbook path"}
+{"timestamp": "2026-07-20T09:08:59.920341+00:00", "event": "Workbook scanned", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmpezkpu_jn\\active.xlsx", "row_count": 2, "pending": 1, "failed": 1}
+{"timestamp": "2026-07-20T09:08:59.921220+00:00", "event": "Workbook processing completed", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmpezkpu_jn\\active.xlsx", "row_count": 2, "pending": 1, "failed": 1}
+{"timestamp": "2026-07-20T09:08:59.921998+00:00", "event": "Final dashboard totals", "grand_total_mail": 2, "pending": 1, "failed": 1, "workbook_count": 1}
+{"timestamp": "2026-07-20T09:08:59.922692+00:00", "event": "Final Grand Total Mail", "grand_total_mail": 2, "workbook_count": 1}
+{"timestamp": "2026-07-20T09:09:08.294120+00:00", "event": "Configured workbook discovered", "source": "Schedule", "schedule": "Schedule", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmplu5gedo4\\scheduled.xlsx"}
+{"timestamp": "2026-07-20T09:09:08.295093+00:00", "event": "Configured workbook discovered", "source": "Manual Send", "schedule": "", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmplu5gedo4\\manual.xlsx"}
+{"timestamp": "2026-07-20T09:09:08.296029+00:00", "event": "Configured workbook discovered", "source": "Schedule", "schedule": "Schedule", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmplu5gedo4\\scheduled.xlsx"}
+{"timestamp": "2026-07-20T09:09:08.296962+00:00", "event": "Configured workbook discovered", "source": "Schedule", "schedule": "Schedule", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmplu5gedo4\\scheduled.xlsx"}
+{"timestamp": "2026-07-20T09:09:08.303171+00:00", "event": "Workbook scanned", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmplu5gedo4\\scheduled.xlsx", "row_count": 3, "pending": 1, "failed": 1}
+{"timestamp": "2026-07-20T09:09:08.304010+00:00", "event": "Workbook processing completed", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmplu5gedo4\\scheduled.xlsx", "row_count": 3, "pending": 1, "failed": 1}
+{"timestamp": "2026-07-20T09:09:08.305147+00:00", "event": "Final dashboard totals", "grand_total_mail": 3, "pending": 1, "failed": 1, "workbook_count": 1}
+{"timestamp": "2026-07-20T09:09:08.305876+00:00", "event": "Final Grand Total Mail", "grand_total_mail": 3, "workbook_count": 1}
+{"timestamp": "2026-07-20T09:09:08.316355+00:00", "event": "Configured workbook discovered", "source": "Manual Send", "schedule": "", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmpjemcq3qe\\manual.xlsx"}
+{"timestamp": "2026-07-20T09:09:08.317078+00:00", "event": "Final dashboard totals", "grand_total_mail": 0, "pending": 0, "failed": 0, "workbook_count": 0}
+{"timestamp": "2026-07-20T09:09:08.317765+00:00", "event": "Final Grand Total Mail", "grand_total_mail": 0, "workbook_count": 0}
+{"timestamp": "2026-07-20T09:09:08.334182+00:00", "event": "Configured workbook discovered", "source": "Schedule", "schedule": "A", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmpm0xr26h4\\first.xlsx"}
+{"timestamp": "2026-07-20T09:09:08.335789+00:00", "event": "Configured workbook discovered", "source": "Schedule", "schedule": "B", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmpm0xr26h4\\second.xlsx"}
+{"timestamp": "2026-07-20T09:09:08.341360+00:00", "event": "Workbook scanned", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmpm0xr26h4\\first.xlsx", "row_count": 3, "pending": 1, "failed": 1}
+{"timestamp": "2026-07-20T09:09:08.342129+00:00", "event": "Workbook processing completed", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmpm0xr26h4\\first.xlsx", "row_count": 3, "pending": 1, "failed": 1}
+{"timestamp": "2026-07-20T09:09:08.346710+00:00", "event": "Workbook scanned", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmpm0xr26h4\\second.xlsx", "row_count": 3, "pending": 2, "failed": 1}
+{"timestamp": "2026-07-20T09:09:08.347423+00:00", "event": "Workbook processing completed", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmpm0xr26h4\\second.xlsx", "row_count": 3, "pending": 2, "failed": 1}
+{"timestamp": "2026-07-20T09:09:08.348113+00:00", "event": "Final dashboard totals", "grand_total_mail": 6, "pending": 3, "failed": 2, "workbook_count": 2}
+{"timestamp": "2026-07-20T09:09:08.348801+00:00", "event": "Final Grand Total Mail", "grand_total_mail": 6, "workbook_count": 2}
+{"timestamp": "2026-07-20T09:09:08.357657+00:00", "event": "Configured workbook discovered", "source": "Schedule", "schedule": "One", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmpjl5n_jdu\\one.xlsx"}
+{"timestamp": "2026-07-20T09:09:08.362327+00:00", "event": "Workbook scanned", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmpjl5n_jdu\\one.xlsx", "row_count": 4, "pending": 2, "failed": 1}
+{"timestamp": "2026-07-20T09:09:08.363033+00:00", "event": "Workbook processing completed", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmpjl5n_jdu\\one.xlsx", "row_count": 4, "pending": 2, "failed": 1}
+{"timestamp": "2026-07-20T09:09:08.363723+00:00", "event": "Final dashboard totals", "grand_total_mail": 4, "pending": 2, "failed": 1, "workbook_count": 1}
+{"timestamp": "2026-07-20T09:09:08.364406+00:00", "event": "Final Grand Total Mail", "grand_total_mail": 4, "workbook_count": 1}
+{"timestamp": "2026-07-20T09:09:08.381544+00:00", "event": "Configured workbook discovered", "source": "Schedule", "schedule": "Active", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmp5vwakzgw\\active.xlsx"}
+{"timestamp": "2026-07-20T09:09:08.382552+00:00", "event": "Duplicate workbook skipped", "source": "Schedule", "schedule": "Duplicate", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmp5vwakzgw\\active.xlsx", "reason": "Duplicate workbook path"}
+{"timestamp": "2026-07-20T09:09:08.383244+00:00", "event": "Workbook skipped", "source": "Schedule", "schedule": "Disabled", "reason": "Schedule disabled"}
+{"timestamp": "2026-07-20T09:09:08.384441+00:00", "event": "Missing workbook skipped", "source": "Schedule", "schedule": "Missing", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmp5vwakzgw\\missing.xlsx", "reason": "Workbook missing"}
+{"timestamp": "2026-07-20T09:09:08.385967+00:00", "event": "Workbook skipped", "source": "Schedule", "schedule": "Empty", "reason": "Empty workbook path"}
+{"timestamp": "2026-07-20T09:09:08.387119+00:00", "event": "Configured workbook discovered", "source": "Schedule", "schedule": "Active", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmp5vwakzgw\\active.xlsx"}
+{"timestamp": "2026-07-20T09:09:08.388124+00:00", "event": "Duplicate workbook skipped", "source": "Schedule", "schedule": "Duplicate", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmp5vwakzgw\\active.xlsx", "reason": "Duplicate workbook path"}
+{"timestamp": "2026-07-20T09:09:08.388806+00:00", "event": "Workbook skipped", "source": "Schedule", "schedule": "Disabled", "reason": "Schedule disabled"}
+{"timestamp": "2026-07-20T09:09:08.389750+00:00", "event": "Missing workbook skipped", "source": "Schedule", "schedule": "Missing", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmp5vwakzgw\\missing.xlsx", "reason": "Workbook missing"}
+{"timestamp": "2026-07-20T09:09:08.390444+00:00", "event": "Workbook skipped", "source": "Schedule", "schedule": "Empty", "reason": "Empty workbook path"}
+{"timestamp": "2026-07-20T09:09:08.394935+00:00", "event": "Workbook scanned", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmp5vwakzgw\\active.xlsx", "row_count": 2, "pending": 1, "failed": 1}
+{"timestamp": "2026-07-20T09:09:08.395644+00:00", "event": "Workbook processing completed", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmp5vwakzgw\\active.xlsx", "row_count": 2, "pending": 1, "failed": 1}
+{"timestamp": "2026-07-20T09:09:08.396335+00:00", "event": "Final dashboard totals", "grand_total_mail": 2, "pending": 1, "failed": 1, "workbook_count": 1}
+{"timestamp": "2026-07-20T09:09:08.396988+00:00", "event": "Final Grand Total Mail", "grand_total_mail": 2, "workbook_count": 1}
+{"timestamp": "2026-07-20T09:21:09.402848+00:00", "event": "Configured workbook discovered", "source": "Schedule", "schedule": "powerSoft", "workbook": "F:\\CODEX\\Email_Automation_V2\\PowerSoft\\PowerSoftmail_automation_v2.xlsx"}
+{"timestamp": "2026-07-20T09:21:09.427112+00:00", "event": "Workbook scanned", "workbook": "F:\\CODEX\\Email_Automation_V2\\PowerSoft\\PowerSoftmail_automation_v2.xlsx", "row_count": 9, "pending": 6, "failed": 0}
+{"timestamp": "2026-07-20T09:21:09.428200+00:00", "event": "Workbook processing completed", "workbook": "F:\\CODEX\\Email_Automation_V2\\PowerSoft\\PowerSoftmail_automation_v2.xlsx", "row_count": 9, "pending": 6, "failed": 0}
+{"timestamp": "2026-07-20T09:21:09.429363+00:00", "event": "Final dashboard totals", "grand_total_mail": 9, "pending": 6, "failed": 0, "workbook_count": 1}
+{"timestamp": "2026-07-20T09:21:09.430412+00:00", "event": "Final Grand Total Mail", "grand_total_mail": 9, "workbook_count": 1}
+{"timestamp": "2026-07-20T10:10:23.482711+00:00", "event": "Configured workbook discovered", "source": "Schedule", "schedule": "powerSoft", "workbook": "F:\\CODEX\\Email_Automation_V2\\PowerSoft\\PowerSoftmail_automation_v2.xlsx"}
+{"timestamp": "2026-07-20T10:10:23.484463+00:00", "event": "Duplicate workbook skipped", "source": "Manual Send", "schedule": "", "workbook": "F:\\CODEX\\Email_Automation_V2\\PowerSoft\\PowerSoftmail_automation_v2.xlsx", "reason": "Duplicate workbook path"}
+{"timestamp": "2026-07-20T10:10:23.485842+00:00", "event": "Configured workbook discovered", "source": "Manual Send", "schedule": "", "workbook": "F:\\CODEX\\Email_automation\\mail_list.xlsx"}
+{"timestamp": "2026-07-20T10:19:29.079282+00:00", "event": "Configured workbook discovered", "source": "Schedule", "schedule": "powerSoft", "workbook": "F:\\CODEX\\Email_Automation_V2\\PowerSoft\\PowerSoftmail_automation_v2.xlsx"}
+{"timestamp": "2026-07-20T10:19:29.089743+00:00", "event": "Workbook scanned", "workbook": "F:\\CODEX\\Email_Automation_V2\\PowerSoft\\PowerSoftmail_automation_v2.xlsx", "row_count": 9, "pending": 6, "failed": 0}
+{"timestamp": "2026-07-20T10:19:29.090857+00:00", "event": "Workbook processing completed", "workbook": "F:\\CODEX\\Email_Automation_V2\\PowerSoft\\PowerSoftmail_automation_v2.xlsx", "row_count": 9, "pending": 6, "failed": 0}
+{"timestamp": "2026-07-20T10:19:29.091932+00:00", "event": "Final dashboard totals", "grand_total_mail": 9, "pending": 6, "failed": 0, "workbook_count": 1}
+{"timestamp": "2026-07-20T10:19:29.092986+00:00", "event": "Final Grand Total Mail", "grand_total_mail": 9, "workbook_count": 1}
+{"timestamp": "2026-07-20T10:22:21.626751+00:00", "event": "Configured workbook discovered", "source": "Schedule", "schedule": "Schedule", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmp1i6i89z_\\scheduled.xlsx"}
+{"timestamp": "2026-07-20T10:22:21.627880+00:00", "event": "Configured workbook discovered", "source": "Manual Send", "schedule": "", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmp1i6i89z_\\manual.xlsx"}
+{"timestamp": "2026-07-20T10:22:21.629458+00:00", "event": "Configured workbook discovered", "source": "Schedule", "schedule": "Schedule", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmp1i6i89z_\\scheduled.xlsx"}
+{"timestamp": "2026-07-20T10:22:21.631076+00:00", "event": "Configured workbook discovered", "source": "Schedule", "schedule": "Schedule", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmp1i6i89z_\\scheduled.xlsx"}
+{"timestamp": "2026-07-20T10:22:21.637985+00:00", "event": "Workbook scanned", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmp1i6i89z_\\scheduled.xlsx", "row_count": 3, "pending": 1, "failed": 1}
+{"timestamp": "2026-07-20T10:22:21.638903+00:00", "event": "Workbook processing completed", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmp1i6i89z_\\scheduled.xlsx", "row_count": 3, "pending": 1, "failed": 1}
+{"timestamp": "2026-07-20T10:22:21.640357+00:00", "event": "Final dashboard totals", "grand_total_mail": 3, "pending": 1, "failed": 1, "workbook_count": 1}
+{"timestamp": "2026-07-20T10:22:21.641508+00:00", "event": "Final Grand Total Mail", "grand_total_mail": 3, "workbook_count": 1}
+{"timestamp": "2026-07-20T10:22:21.654004+00:00", "event": "Configured workbook discovered", "source": "Manual Send", "schedule": "", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmplme8opml\\manual.xlsx"}
+{"timestamp": "2026-07-20T10:22:21.654793+00:00", "event": "Final dashboard totals", "grand_total_mail": 0, "pending": 0, "failed": 0, "workbook_count": 0}
+{"timestamp": "2026-07-20T10:22:21.655522+00:00", "event": "Final Grand Total Mail", "grand_total_mail": 0, "workbook_count": 0}
+{"timestamp": "2026-07-20T10:22:21.671792+00:00", "event": "Configured workbook discovered", "source": "Schedule", "schedule": "A", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmp4ct1iwq2\\first.xlsx"}
+{"timestamp": "2026-07-20T10:22:21.672811+00:00", "event": "Configured workbook discovered", "source": "Schedule", "schedule": "B", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmp4ct1iwq2\\second.xlsx"}
+{"timestamp": "2026-07-20T10:22:21.679062+00:00", "event": "Workbook scanned", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmp4ct1iwq2\\first.xlsx", "row_count": 3, "pending": 1, "failed": 1}
+{"timestamp": "2026-07-20T10:22:21.679997+00:00", "event": "Workbook processing completed", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmp4ct1iwq2\\first.xlsx", "row_count": 3, "pending": 1, "failed": 1}
+{"timestamp": "2026-07-20T10:22:21.685929+00:00", "event": "Workbook scanned", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmp4ct1iwq2\\second.xlsx", "row_count": 3, "pending": 2, "failed": 1}
+{"timestamp": "2026-07-20T10:22:21.686824+00:00", "event": "Workbook processing completed", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmp4ct1iwq2\\second.xlsx", "row_count": 3, "pending": 2, "failed": 1}
+{"timestamp": "2026-07-20T10:22:21.687636+00:00", "event": "Final dashboard totals", "grand_total_mail": 6, "pending": 3, "failed": 2, "workbook_count": 2}
+{"timestamp": "2026-07-20T10:22:21.688357+00:00", "event": "Final Grand Total Mail", "grand_total_mail": 6, "workbook_count": 2}
+{"timestamp": "2026-07-20T10:22:21.700207+00:00", "event": "Configured workbook discovered", "source": "Schedule", "schedule": "One", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmpqpd0zgh9\\one.xlsx"}
+{"timestamp": "2026-07-20T10:22:21.705660+00:00", "event": "Workbook scanned", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmpqpd0zgh9\\one.xlsx", "row_count": 4, "pending": 2, "failed": 1}
+{"timestamp": "2026-07-20T10:22:21.707517+00:00", "event": "Workbook processing completed", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmpqpd0zgh9\\one.xlsx", "row_count": 4, "pending": 2, "failed": 1}
+{"timestamp": "2026-07-20T10:22:21.708783+00:00", "event": "Final dashboard totals", "grand_total_mail": 4, "pending": 2, "failed": 1, "workbook_count": 1}
+{"timestamp": "2026-07-20T10:22:21.709676+00:00", "event": "Final Grand Total Mail", "grand_total_mail": 4, "workbook_count": 1}
+{"timestamp": "2026-07-20T10:22:21.726682+00:00", "event": "Configured workbook discovered", "source": "Schedule", "schedule": "Active", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmpt4uab8l6\\active.xlsx"}
+{"timestamp": "2026-07-20T10:22:21.727770+00:00", "event": "Duplicate workbook skipped", "source": "Schedule", "schedule": "Duplicate", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmpt4uab8l6\\active.xlsx", "reason": "Duplicate workbook path"}
+{"timestamp": "2026-07-20T10:22:21.728493+00:00", "event": "Workbook skipped", "source": "Schedule", "schedule": "Disabled", "reason": "Schedule disabled"}
+{"timestamp": "2026-07-20T10:22:21.729524+00:00", "event": "Missing workbook skipped", "source": "Schedule", "schedule": "Missing", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmpt4uab8l6\\missing.xlsx", "reason": "Workbook missing"}
+{"timestamp": "2026-07-20T10:22:21.730212+00:00", "event": "Workbook skipped", "source": "Schedule", "schedule": "Empty", "reason": "Empty workbook path"}
+{"timestamp": "2026-07-20T10:22:21.731170+00:00", "event": "Configured workbook discovered", "source": "Schedule", "schedule": "Active", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmpt4uab8l6\\active.xlsx"}
+{"timestamp": "2026-07-20T10:22:21.732053+00:00", "event": "Duplicate workbook skipped", "source": "Schedule", "schedule": "Duplicate", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmpt4uab8l6\\active.xlsx", "reason": "Duplicate workbook path"}
+{"timestamp": "2026-07-20T10:22:21.732735+00:00", "event": "Workbook skipped", "source": "Schedule", "schedule": "Disabled", "reason": "Schedule disabled"}
+{"timestamp": "2026-07-20T10:22:21.733743+00:00", "event": "Missing workbook skipped", "source": "Schedule", "schedule": "Missing", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmpt4uab8l6\\missing.xlsx", "reason": "Workbook missing"}
+{"timestamp": "2026-07-20T10:22:21.734441+00:00", "event": "Workbook skipped", "source": "Schedule", "schedule": "Empty", "reason": "Empty workbook path"}
+{"timestamp": "2026-07-20T10:22:21.739324+00:00", "event": "Workbook scanned", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmpt4uab8l6\\active.xlsx", "row_count": 2, "pending": 1, "failed": 1}
+{"timestamp": "2026-07-20T10:22:21.740497+00:00", "event": "Workbook processing completed", "workbook": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmpt4uab8l6\\active.xlsx", "row_count": 2, "pending": 1, "failed": 1}
+{"timestamp": "2026-07-20T10:22:21.741692+00:00", "event": "Final dashboard totals", "grand_total_mail": 2, "pending": 1, "failed": 1, "workbook_count": 1}
+{"timestamp": "2026-07-20T10:22:21.742563+00:00", "event": "Final Grand Total Mail", "grand_total_mail": 2, "workbook_count": 1}
+{"timestamp": "2026-07-20T10:23:16.949172+00:00", "event": "Configured workbook discovered", "source": "Schedule", "schedule": "powerSoft", "workbook": "F:\\CODEX\\Email_Automation_V2\\PowerSoft\\PowerSoftmail_automation_v2.xlsx"}
+{"timestamp": "2026-07-20T10:23:16.964372+00:00", "event": "Workbook scanned", "workbook": "F:\\CODEX\\Email_Automation_V2\\PowerSoft\\PowerSoftmail_automation_v2.xlsx", "row_count": 9, "pending": 6, "failed": 0}
+{"timestamp": "2026-07-20T10:23:16.965598+00:00", "event": "Workbook processing completed", "workbook": "F:\\CODEX\\Email_Automation_V2\\PowerSoft\\PowerSoftmail_automation_v2.xlsx", "row_count": 9, "pending": 6, "failed": 0}
+{"timestamp": "2026-07-20T10:23:16.966793+00:00", "event": "Final dashboard totals", "grand_total_mail": 9, "pending": 6, "failed": 0, "workbook_count": 1}
+{"timestamp": "2026-07-20T10:23:16.967866+00:00", "event": "Final Grand Total Mail", "grand_total_mail": 9, "workbook_count": 1}
+{"timestamp": "2026-07-20T10:24:10.103225+00:00", "event": "Configured workbook discovered", "source": "Schedule", "schedule": "powerSoft", "workbook": "F:\\CODEX\\Email_Automation_V2\\PowerSoft\\PowerSoftmail_automation_v2.xlsx"}
+{"timestamp": "2026-07-20T10:24:10.114363+00:00", "event": "Workbook scanned", "workbook": "F:\\CODEX\\Email_Automation_V2\\PowerSoft\\PowerSoftmail_automation_v2.xlsx", "row_count": 9, "pending": 6, "failed": 0}
+{"timestamp": "2026-07-20T10:24:10.115458+00:00", "event": "Workbook processing completed", "workbook": "F:\\CODEX\\Email_Automation_V2\\PowerSoft\\PowerSoftmail_automation_v2.xlsx", "row_count": 9, "pending": 6, "failed": 0}
+{"timestamp": "2026-07-20T10:24:10.116546+00:00", "event": "Final dashboard totals", "grand_total_mail": 9, "pending": 6, "failed": 0, "workbook_count": 1}
+{"timestamp": "2026-07-20T10:24:10.117595+00:00", "event": "Final Grand Total Mail", "grand_total_mail": 9, "workbook_count": 1}
+{"timestamp": "2026-07-20T10:24:22.707297+00:00", "event": "Configured workbook discovered", "source": "Schedule", "schedule": "powerSoft", "workbook": "F:\\CODEX\\Email_Automation_V2\\PowerSoft\\PowerSoftmail_automation_v2.xlsx"}
+{"timestamp": "2026-07-20T10:24:22.709027+00:00", "event": "Duplicate workbook skipped", "source": "Manual Send", "schedule": "", "workbook": "F:\\CODEX\\Email_Automation_V2\\PowerSoft\\PowerSoftmail_automation_v2.xlsx", "reason": "Duplicate workbook path"}
+{"timestamp": "2026-07-20T10:24:22.710449+00:00", "event": "Configured workbook discovered", "source": "Manual Send", "schedule": "", "workbook": "F:\\CODEX\\Email_automation\\mail_list.xlsx"}
+{"timestamp": "2026-07-21T05:00:50.703235+00:00", "event": "Configured workbook discovered", "source": "Schedule", "schedule": "powerSoft", "workbook": "F:\\CODEX\\Email_Automation_V2\\PowerSoft\\PowerSoftmail_automation_v2.xlsx"}
+{"timestamp": "2026-07-21T05:00:50.716201+00:00", "event": "Workbook scanned", "workbook": "F:\\CODEX\\Email_Automation_V2\\PowerSoft\\PowerSoftmail_automation_v2.xlsx", "row_count": 9, "pending": 0, "failed": 1}
+{"timestamp": "2026-07-21T05:00:50.717346+00:00", "event": "Workbook processing completed", "workbook": "F:\\CODEX\\Email_Automation_V2\\PowerSoft\\PowerSoftmail_automation_v2.xlsx", "row_count": 9, "pending": 0, "failed": 1}
+{"timestamp": "2026-07-21T05:00:50.718508+00:00", "event": "Final dashboard totals", "grand_total_mail": 9, "pending": 0, "failed": 1, "workbook_count": 1}
+{"timestamp": "2026-07-21T05:00:50.719569+00:00", "event": "Final Grand Total Mail", "grand_total_mail": 9, "workbook_count": 1}
+{"timestamp": "2026-07-21T05:02:39.919851+00:00", "event": "Configured workbook discovered", "source": "Schedule", "schedule": "powerSoft", "workbook": "F:\\CODEX\\Email_Automation_V2\\PowerSoft\\PowerSoftmail_automation_v2.xlsx"}
+{"timestamp": "2026-07-21T05:02:39.930340+00:00", "event": "Workbook scanned", "workbook": "F:\\CODEX\\Email_Automation_V2\\PowerSoft\\PowerSoftmail_automation_v2.xlsx", "row_count": 9, "pending": 0, "failed": 1}
+{"timestamp": "2026-07-21T05:02:39.931490+00:00", "event": "Workbook processing completed", "workbook": "F:\\CODEX\\Email_Automation_V2\\PowerSoft\\PowerSoftmail_automation_v2.xlsx", "row_count": 9, "pending": 0, "failed": 1}
+{"timestamp": "2026-07-21T05:02:39.932573+00:00", "event": "Final dashboard totals", "grand_total_mail": 9, "pending": 0, "failed": 1, "workbook_count": 1}
+{"timestamp": "2026-07-21T05:02:39.933629+00:00", "event": "Final Grand Total Mail", "grand_total_mail": 9, "workbook_count": 1}
+{"timestamp": "2026-07-21T05:10:43.045339+00:00", "event": "Configured workbook discovered", "source": "Schedule", "schedule": "powerSoft", "workbook": "F:\\CODEX\\Email_Automation_V2\\PowerSoft\\PowerSoftmail_automation_v2.xlsx"}
+{"timestamp": "2026-07-21T05:10:43.056144+00:00", "event": "Workbook scanned", "workbook": "F:\\CODEX\\Email_Automation_V2\\PowerSoft\\PowerSoftmail_automation_v2.xlsx", "row_count": 9, "pending": 0, "failed": 1}
+{"timestamp": "2026-07-21T05:10:43.057273+00:00", "event": "Workbook processing completed", "workbook": "F:\\CODEX\\Email_Automation_V2\\PowerSoft\\PowerSoftmail_automation_v2.xlsx", "row_count": 9, "pending": 0, "failed": 1}
+{"timestamp": "2026-07-21T05:10:43.058395+00:00", "event": "Final dashboard totals", "grand_total_mail": 9, "pending": 0, "failed": 1, "workbook_count": 1}
+{"timestamp": "2026-07-21T05:10:43.059535+00:00", "event": "Final Grand Total Mail", "grand_total_mail": 9, "workbook_count": 1}
+{"timestamp": "2026-07-21T05:16:03.542850+00:00", "event": "Configured workbook discovered", "source": "Schedule", "schedule": "powerSoft", "workbook": "F:\\CODEX\\Email_Automation_V2\\PowerSoft\\PowerSoftmail_automation_v2.xlsx"}
+{"timestamp": "2026-07-21T05:16:03.557765+00:00", "event": "Workbook scanned", "workbook": "F:\\CODEX\\Email_Automation_V2\\PowerSoft\\PowerSoftmail_automation_v2.xlsx", "row_count": 9, "pending": 0, "failed": 1}
+{"timestamp": "2026-07-21T05:16:03.558888+00:00", "event": "Workbook processing completed", "workbook": "F:\\CODEX\\Email_Automation_V2\\PowerSoft\\PowerSoftmail_automation_v2.xlsx", "row_count": 9, "pending": 0, "failed": 1}
+{"timestamp": "2026-07-21T05:16:03.559994+00:00", "event": "Final dashboard totals", "grand_total_mail": 9, "pending": 0, "failed": 1, "workbook_count": 1}
+{"timestamp": "2026-07-21T05:16:03.561062+00:00", "event": "Final Grand Total Mail", "grand_total_mail": 9, "workbook_count": 1}
+{"timestamp": "2026-07-21T05:18:52.626065+00:00", "event": "Configured workbook discovered", "source": "Schedule", "schedule": "powerSoft", "workbook": "F:\\CODEX\\Email_Automation_V2\\PowerSoft\\PowerSoftmail_automation_v2.xlsx"}
+{"timestamp": "2026-07-21T05:18:52.637929+00:00", "event": "Workbook scanned", "workbook": "F:\\CODEX\\Email_Automation_V2\\PowerSoft\\PowerSoftmail_automation_v2.xlsx", "row_count": 9, "pending": 0, "failed": 1}
+{"timestamp": "2026-07-21T05:18:52.639100+00:00", "event": "Workbook processing completed", "workbook": "F:\\CODEX\\Email_Automation_V2\\PowerSoft\\PowerSoftmail_automation_v2.xlsx", "row_count": 9, "pending": 0, "failed": 1}
+{"timestamp": "2026-07-21T05:18:52.640156+00:00", "event": "Final dashboard totals", "grand_total_mail": 9, "pending": 0, "failed": 1, "workbook_count": 1}
+{"timestamp": "2026-07-21T05:18:52.641191+00:00", "event": "Final Grand Total Mail", "grand_total_mail": 9, "workbook_count": 1}
+{"timestamp": "2026-07-21T05:31:43.489507+00:00", "event": "Configured workbook discovered", "source": "Schedule", "schedule": "powerSoft", "workbook": "F:\\CODEX\\Email_Automation_V2\\PowerSoft\\PowerSoftmail_automation_v2.xlsx"}
+{"timestamp": "2026-07-21T05:31:43.500708+00:00", "event": "Workbook scanned", "workbook": "F:\\CODEX\\Email_Automation_V2\\PowerSoft\\PowerSoftmail_automation_v2.xlsx", "row_count": 9, "pending": 0, "failed": 1}
+{"timestamp": "2026-07-21T05:31:43.501848+00:00", "event": "Workbook processing completed", "workbook": "F:\\CODEX\\Email_Automation_V2\\PowerSoft\\PowerSoftmail_automation_v2.xlsx", "row_count": 9, "pending": 0, "failed": 1}
+{"timestamp": "2026-07-21T05:31:43.502962+00:00", "event": "Final dashboard totals", "grand_total_mail": 9, "pending": 0, "failed": 1, "workbook_count": 1}
+{"timestamp": "2026-07-21T05:31:43.504109+00:00", "event": "Final Grand Total Mail", "grand_total_mail": 9, "workbook_count": 1}
+{"timestamp": "2026-07-21T05:33:20.347579+00:00", "event": "Configured workbook discovered", "source": "Schedule", "schedule": "powerSoft", "workbook": "F:\\CODEX\\Email_Automation_V2\\PowerSoft\\PowerSoftmail_automation_v2.xlsx"}
+{"timestamp": "2026-07-21T05:33:20.359735+00:00", "event": "Workbook scanned", "workbook": "F:\\CODEX\\Email_Automation_V2\\PowerSoft\\PowerSoftmail_automation_v2.xlsx", "row_count": 9, "pending": 0, "failed": 1}
+{"timestamp": "2026-07-21T05:33:20.360862+00:00", "event": "Workbook processing completed", "workbook": "F:\\CODEX\\Email_Automation_V2\\PowerSoft\\PowerSoftmail_automation_v2.xlsx", "row_count": 9, "pending": 0, "failed": 1}
+{"timestamp": "2026-07-21T05:33:20.362019+00:00", "event": "Final dashboard totals", "grand_total_mail": 9, "pending": 0, "failed": 1, "workbook_count": 1}
+{"timestamp": "2026-07-21T05:33:20.363078+00:00", "event": "Final Grand Total Mail", "grand_total_mail": 9, "workbook_count": 1}

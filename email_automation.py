@@ -13,7 +13,7 @@ import sys
 import threading
 import time
 import uuid
-from urllib.parse import quote
+from urllib.parse import quote, urlencode
 from urllib.error import HTTPError, URLError
 from urllib.request import Request, urlopen
 from datetime import datetime, timezone
@@ -35,7 +35,7 @@ from tracking_sync_service import TrackingSynchronizationService, synchronizatio
 
 APP_NAME = "Email Automation"
 TASK_NAME = "The Power People Daily Email Automation"
-DEFAULT_DATA_DIR = r"F:\CODEX\Email_automation"
+DEFAULT_DATA_DIR = ""
 DEFAULT_CONFIG = {"daily_limit": 5, "schedule_time": "09:00", "data_dir": DEFAULT_DATA_DIR, "default_sender_name": "The Power People", "random_delay_min": 5, "random_delay_max": 15, "retry_count": 1, "backup_enabled": True, "theme": "Light", "tracking_sync_enabled": False, "tracking_sync_interval_hours": 5, "tracking_last_sync_time": "", "FullSynchronizationDebug": True}
 TRACKING_BASE_URL = "https://emailtrackingserver-v2-2.onrender.com"
 SEND_REGISTRATION_ENDPOINT = "/api/tracking/register-send"
@@ -86,7 +86,8 @@ def save_config(cfg):
 
 def app_paths(cfg=None):
     cfg = cfg or load_config()
-    data = Path(cfg["data_dir"])
+    data_dir = str(cfg.get("data_dir") or "").strip()
+    data = Path(data_dir) if data_dir else Path()
     root = install_dir()
     return {
         "root": root,
@@ -154,6 +155,143 @@ def tracking_registration_logger():
         handler.setFormatter(logging.Formatter("%(asctime)s %(levelname)s %(message)s"))
         logger.addHandler(handler)
     return logger
+
+
+def synchronization_flow_log(event, **values):
+    try:
+        path = app_paths()["debug"] / "synchronization-flow.log"
+        path.parent.mkdir(parents=True, exist_ok=True)
+        entry = {"timestamp": datetime.now(timezone.utc).isoformat(), "event": event, **values}
+        with path.open("a", encoding="utf-8") as handle:
+            handle.write(json.dumps(entry, ensure_ascii=False, default=str) + "\n")
+    except Exception:
+        pass
+
+
+def dashboard_api_log(event, **values):
+    try:
+        path = app_paths()["debug"] / "dashboard-api.log"
+        path.parent.mkdir(parents=True, exist_ok=True)
+        entry = {"timestamp": datetime.now(timezone.utc).isoformat(), "event": event, **values}
+        with path.open("a", encoding="utf-8") as handle:
+            handle.write(json.dumps(entry, ensure_ascii=False, default=str) + "\n")
+    except Exception:
+        pass
+
+
+def dashboard_workbook_log(event, **values):
+    try:
+        path = app_paths()["debug"] / "dashboard-workbooks.log"
+        path.parent.mkdir(parents=True, exist_ok=True)
+        entry = {"timestamp": datetime.now(timezone.utc).isoformat(), "event": event, **values}
+        with path.open("a", encoding="utf-8") as handle:
+            handle.write(json.dumps(entry, ensure_ascii=False, default=str) + "\n")
+    except Exception:
+        pass
+
+
+def fetch_dashboard_statistics():
+    url = f"{TRACKING_BASE_URL.rstrip('/')}/api/dashboard/statistics"
+    dashboard_api_log("Dashboard Statistics Request", method="GET", url=url)
+    payload = TrackingSynchronizationService._http_get(url)
+    if not isinstance(payload, dict):
+        raise ValueError("Dashboard statistics API returned an unsupported JSON format")
+    dashboard_api_log("Dashboard Statistics Response", url=url, payload=payload)
+    return payload
+
+
+def dashboard_value(statistics, key, default="N/A"):
+    if isinstance(statistics, dict) and key in statistics and statistics.get(key) not in (None, ""):
+        return statistics.get(key)
+    return default
+
+
+def dashboard_rate_value(statistics, key):
+    value = dashboard_value(statistics, key)
+    if isinstance(value, (int, float)):
+        return f"{value:.1f}%"
+    text = str(value)
+    return text if text == "N/A" or text.endswith("%") else f"{text}%"
+
+
+REPORT_FILTER_KEYS = ("sender_email", "project_name", "is_reply", "is_bounce", "is_open", "is_click", "is_download")
+
+
+def report_api_url(path, params=None):
+    query = urlencode({key: value for key, value in (params or {}).items() if value not in (None, "", "All")})
+    return f"{TRACKING_BASE_URL.rstrip('/')}{path}" + (f"?{query}" if query else "")
+
+
+def fetch_report_filter_options():
+    payload = TrackingSynchronizationService._http_get(report_api_url("/api/report/filter-options"))
+    if not isinstance(payload, dict):
+        raise ValueError("Report filter-options API returned an unsupported JSON format")
+    return payload
+
+
+def fetch_report_page(page=1, page_size=PAGE_SIZE, filters=None):
+    params = {"page": page, "page_size": page_size}
+    params.update(filters or {})
+    payload = TrackingSynchronizationService._http_get(report_api_url("/api/report", params))
+    if not isinstance(payload, (dict, list)):
+        raise ValueError("Report API returned an unsupported JSON format")
+    return payload
+
+
+def download_report_export(filters=None):
+    request = Request(report_api_url("/api/report/export", filters or {}), headers={"Accept": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet,application/octet-stream", "User-Agent": "EmailAutomation/2"})
+    with urlopen(request, timeout=120) as response:
+        return response.read()
+
+
+def report_list_from_payload(payload):
+    if isinstance(payload, list):
+        return payload
+    if isinstance(payload, dict):
+        for key in ("records", "data", "results", "items", "rows"):
+            value = payload.get(key)
+            if isinstance(value, list):
+                return value
+    return []
+
+
+def report_total_from_payload(payload, records_count=0):
+    if isinstance(payload, dict):
+        for key in ("total", "total_records", "total_count", "count", "filtered_total"):
+            try:
+                value = payload.get(key)
+                if value not in (None, ""):
+                    return int(value)
+            except (TypeError, ValueError):
+                pass
+    return int(records_count or 0)
+
+
+def report_option_values(payload, *keys):
+    for key in keys:
+        value = payload.get(key) if isinstance(payload, dict) else None
+        if isinstance(value, list):
+            return ["All"] + [str(item) for item in value if str(item or "").strip()]
+    return ["All"]
+
+
+def report_record_value(record, *keys):
+    if not isinstance(record, dict):
+        return ""
+    normalized = {str(key).replace("_", "").casefold(): value for key, value in record.items()}
+    for key in keys:
+        value = normalized.get(str(key).replace("_", "").casefold())
+        if value not in (None, ""):
+            return value
+    return ""
+
+
+def report_yes_no(value):
+    if isinstance(value, bool):
+        return "Yes" if value else "No"
+    if isinstance(value, (int, float)):
+        return "Yes" if value else "No"
+    return "Yes" if str(value or "").strip().casefold() in {"yes", "true", "1", "y"} else "No"
 
 
 def registration_failure(reason, **values):
@@ -300,7 +438,29 @@ def reply_tracking_service():
     return ReplyTrackingService(TRACKING_BASE_URL, app_paths()["debug"])
 
 
+def run_reply_tracking():
+    synchronization_flow_log("Reply Tracking Started")
+    accounts = account_service()
+    service = reply_tracking_service()
+    totals = {"detected": 0, "registered": 0, "skipped": 0, "errors": 0}
+    for account in accounts.list_accounts():
+        configuration = accounts.imap_configuration(account["email"]) if account.get("enabled", True) else None
+        if not configuration:
+            continue
+        try:
+            result = service.check_account(configuration)
+            for key in ("detected", "registered", "skipped"):
+                totals[key] += int(result.get(key, 0))
+        except Exception as exc:
+            totals["errors"] += 1
+            synchronization_flow_log("Reply Tracking Error", email=account.get("email"), error=str(exc))
+            service._log("Errors", account=account.get("email"), error=str(exc))
+    synchronization_flow_log("Reply Tracking Completed", **totals)
+    return totals
+
+
 def run_bounce_detection():
+    synchronization_flow_log("Bounce Tracking Started")
     accounts = account_service()
     service = bounce_tracking_service()
     totals = {"detected": 0, "registered": 0, "duplicates": 0, "skipped": 0, "errors": 0}
@@ -314,31 +474,54 @@ def run_bounce_detection():
                 totals[key] += int(result.get(key, 0))
         except Exception as exc:
             totals["errors"] += 1
+            synchronization_flow_log("Bounce Tracking Error", email=account.get("email"), error=str(exc))
             service._log("Errors", email=account.get("email"), error=str(exc))
+    synchronization_flow_log("Bounce Tracking Completed", **totals)
     return totals
 
 
 def synchronize_with_bounce(last_sync_time="", full_synchronization_debug=False):
-    first = tracking_sync_service().sync(last_sync_time, full_synchronization_debug)
-    bounce = run_bounce_detection()
-    final = dict(first)
+    synchronization_flow_log(
+        "Synchronization Started",
+        last_sync_time=last_sync_time,
+        full_synchronization_debug=full_synchronization_debug,
+    )
+    try:
+        reply = run_reply_tracking()
+    except Exception as exc:
+        reply = {"detected": 0, "registered": 0, "skipped": 0, "errors": 1}
+        synchronization_flow_log("Reply Tracking Error", error=str(exc))
+        synchronization_flow_log("Reply Tracking Completed", **reply)
+    try:
+        bounce = run_bounce_detection()
+    except Exception as exc:
+        bounce = {"detected": 0, "registered": 0, "duplicates": 0, "skipped": 0, "errors": 1}
+        synchronization_flow_log("Bounce Tracking Error", error=str(exc))
+        synchronization_flow_log("Bounce Tracking Completed", **bounce)
+    synchronization_flow_log("Tracking Synchronization Started", last_sync_time=last_sync_time, full_synchronization_debug=full_synchronization_debug)
+    try:
+        result = tracking_sync_service().sync(last_sync_time, full_synchronization_debug)
+        synchronization_flow_log("Tracking Synchronization Completed", **result)
+    except Exception as exc:
+        synchronization_flow_log("Tracking Synchronization Error", error=str(exc))
+        synchronization_flow_log(
+            "Synchronization Finished",
+            reply=reply,
+            bounce=bounce,
+            tracking_error=str(exc),
+        )
+        raise
+    final = dict(result)
+    final["reply_detected"] = reply["detected"]
+    final["reply_registered"] = reply["registered"]
+    final["reply_skipped"] = reply["skipped"]
+    final["reply_errors"] = reply["errors"]
     final["bounce_detected"] = bounce["detected"]
     final["bounce_registered"] = bounce["registered"]
     final["bounce_duplicates"] = bounce["duplicates"]
     final["bounce_skipped"] = bounce["skipped"]
     final["bounce_errors"] = bounce["errors"]
-    final["post_bounce_sync_ran"] = False
-    if bounce["registered"]:
-        second = tracking_sync_service().sync(first.get("last_sync_time", last_sync_time), full_synchronization_debug)
-        final["post_bounce_sync_ran"] = True
-        final["records_downloaded"] = first.get("records_downloaded", 0) + second.get("records_downloaded", 0)
-        final["rows_updated"] = first.get("rows_updated", 0) + second.get("rows_updated", 0)
-        final["download_records_received"] = first.get("download_records_received", 0) + second.get("download_records_received", 0)
-        final["download_rows_updated"] = first.get("download_rows_updated", 0) + second.get("download_rows_updated", 0)
-        final["bounce_records_received"] = first.get("bounce_records_received", 0) + second.get("bounce_records_received", 0)
-        final["bounce_rows_updated"] = first.get("bounce_rows_updated", 0) + second.get("bounce_rows_updated", 0)
-        final["execution_time"] = first.get("execution_time", 0) + second.get("execution_time", 0)
-        final["last_sync_time"] = second.get("last_sync_time", first.get("last_sync_time", last_sync_time))
+    synchronization_flow_log("Synchronization Finished", **final)
     return final
 
 
@@ -632,7 +815,10 @@ def email_counts_from_sheet(ws, h):
 
 
 def email_grid_page(excel_path=None, page=1, page_size=PAGE_SIZE, search="", sort_key="", sort_reverse=False):
-    p = Path(excel_path) if excel_path else app_paths()["list"]
+    selected_path = str(excel_path or default_manual_excel_file() or "").strip()
+    if not selected_path:
+        return {"rows": [], "counts": {"total": 0, "sent": 0, "pending": 0, "failed": 0}, "page": 1, "total_pages": 1, "filtered_total": 0}
+    p = Path(selected_path)
     if not p.exists():
         return {"rows": [], "counts": {"total": 0, "sent": 0, "pending": 0, "failed": 0}, "page": 1, "total_pages": 1, "filtered_total": 0}
     wb = load_workbook(p, read_only=True, data_only=True)
@@ -687,39 +873,62 @@ def email_grid_data(excel_path=None):
     return page["rows"], page["counts"]
 
 
-def dashboard_excel_summary(page=1, page_size=PAGE_SIZE, search="", sort_key="sender", sort_reverse=False):
+def dashboard_excel_summary(page=1, page_size=PAGE_SIZE, search="", sort_key="sender", sort_reverse=False, workbook_paths=None):
     counts = {"total": 0, "sent": 0, "pending": 0, "failed": 0}
     today_sent = today_failed = weekly_sent = monthly_sent = 0
     per = {}
-    p = app_paths()["list"]
-    if p.exists():
-        wb = load_workbook(p, read_only=True, data_only=True)
-        ws = wb.active
-        h = header_map(ws)
-        now = datetime.now()
-        for values in ws.iter_rows(min_row=2, values_only=True):
-            status = str(row_value(values, h.get("status")) or "")
-            key = status.lower()
-            counts["total"] += 1
-            if key in counts:
-                counts[key] += 1
-            sender_key = h.get("sender_email") or h.get("sender_mail")
-            sender = str(row_value(values, sender_key) or "") if sender_key else ""
-            entry = per.setdefault(sender, {"sent_today": 0, "pending": 0})
-            if key == "pending":
-                entry["pending"] += 1
-            date = row_value(values, h.get("sentdate")) if h.get("sentdate") else None
-            is_today = isinstance(date, datetime) and date.date() == now.date()
-            is_week = isinstance(date, datetime) and 0 <= (now.date() - date.date()).days < 7
-            is_month = isinstance(date, datetime) and date.year == now.year and date.month == now.month
-            if key == "sent":
-                entry["sent_today"] += int(is_today)
-                today_sent += int(is_today)
-                weekly_sent += int(is_week)
-                monthly_sent += int(is_month)
-            if key == "failed" and is_today:
-                today_failed += 1
-        wb.close()
+    now = datetime.now()
+    workbook_paths = configured_dashboard_workbooks() if workbook_paths is None else workbook_paths
+    for p in workbook_paths:
+        workbook_path = Path(p)
+        if not str(workbook_path).strip():
+            dashboard_workbook_log("Workbook skipped", workbook=str(workbook_path), reason="Empty workbook path")
+            continue
+        if not workbook_path.exists():
+            dashboard_workbook_log("Workbook missing", workbook=str(workbook_path))
+            continue
+        workbook_pending = workbook_failed = 0
+        try:
+            wb = load_workbook(workbook_path, read_only=True, data_only=True)
+            try:
+                ws = wb.active
+                h = header_map(ws)
+                workbook_row_count = 0
+                for values in ws.iter_rows(min_row=2, values_only=True):
+                    workbook_row_count += 1
+                    status = str(row_value(values, h.get("status")) or "").strip()
+                    key = status.lower()
+                    counts["total"] += 1
+                    if key in counts:
+                        counts[key] += 1
+                    if key == "pending":
+                        workbook_pending += 1
+                    if key == "failed":
+                        workbook_failed += 1
+                    sender_key = h.get("sender_email") or h.get("sender_mail")
+                    sender = str(row_value(values, sender_key) or "") if sender_key else ""
+                    entry = per.setdefault(sender, {"sent_today": 0, "pending": 0})
+                    if key == "pending":
+                        entry["pending"] += 1
+                    date = row_value(values, h.get("sentdate")) if h.get("sentdate") else None
+                    is_today = isinstance(date, datetime) and date.date() == now.date()
+                    is_week = isinstance(date, datetime) and 0 <= (now.date() - date.date()).days < 7
+                    is_month = isinstance(date, datetime) and date.year == now.year and date.month == now.month
+                    if key == "sent":
+                        entry["sent_today"] += int(is_today)
+                        today_sent += int(is_today)
+                        weekly_sent += int(is_week)
+                        monthly_sent += int(is_month)
+                    if key == "failed" and is_today:
+                        today_failed += 1
+                dashboard_workbook_log("Workbook scanned", workbook=str(workbook_path), row_count=workbook_row_count, pending=workbook_pending, failed=workbook_failed)
+                dashboard_workbook_log("Workbook processing completed", workbook=str(workbook_path), row_count=workbook_row_count, pending=workbook_pending, failed=workbook_failed)
+            finally:
+                wb.close()
+        except Exception as exc:
+            dashboard_workbook_log("Workbook skipped", workbook=str(workbook_path), reason="Workbook scan failed", error=str(exc))
+    dashboard_workbook_log("Final dashboard totals", grand_total_mail=counts["total"], pending=counts["pending"], failed=counts["failed"], workbook_count=len(workbook_paths))
+    dashboard_workbook_log("Final Grand Total Mail", grand_total_mail=counts["total"], workbook_count=len(workbook_paths))
     rows = [(sender, value["sent_today"], value["pending"]) for sender, value in per.items()]
     query = str(search or "").strip()
     if query:
@@ -746,6 +955,12 @@ def send_pending(limit, wait_between=True, progress=None, excel_path=None, attac
     paths = app_paths()
     if excel_path:
         paths["list"] = Path(excel_path)
+    else:
+        default_excel = default_manual_excel_file()
+        if default_excel:
+            paths["list"] = Path(default_excel)
+        else:
+            raise FileNotFoundError("No configured Excel workbook found.")
     if limit < 1:
         raise ValueError("Email count must be at least 1.")
     if not paths["list"].exists():
@@ -1122,7 +1337,7 @@ class SenderWindow:
         ttk.Label(outer, text="Email Sending Dashboard", font=("Segoe UI", 17, "bold")).pack(anchor="w")
         picker = ttk.Frame(outer); picker.pack(fill="x", pady=(10, 0))
         ttk.Label(picker, text="Excel File:").pack(side="left")
-        self.excel_file = tk.StringVar(value=str(app_paths()["list"]))
+        self.excel_file = tk.StringVar(value=default_manual_excel_file())
         ttk.Entry(picker, textvariable=self.excel_file).pack(side="left", fill="x", expand=True, padx=8)
         ttk.Button(picker, text="Browse", command=self.browse).pack(side="left")
         self.attachment_selector = AttachmentMultiSelect(outer)
@@ -1277,6 +1492,8 @@ class SenderWindow:
         self.progress.configure(maximum=min(value, counts["pending"]), value=0)
         self.status_var.set("Preparing to send…")
         excel_file = self.excel_file.get()
+        if excel_file:
+            cfg = load_config(); cfg["manual_excel_file"] = excel_file; save_config(cfg)
         attachment_source = self.attachment_selector.selected_source()
         attachment_ids = self.attachment_selector.selected_ids()
         local_attachment_paths = self.attachment_selector.selected_local_paths()
@@ -1345,7 +1562,11 @@ class SenderWindow:
 
     def browse(self):
         value = filedialog.askopenfilename(parent=self.root, title="Select mail_list.xlsx", filetypes=[("Excel files", "*.xlsx")])
-        if value: self.excel_file.set(value); self.refresh(reset_page=True)
+        if value:
+            self.excel_file.set(value)
+            cfg = load_config(); cfg["manual_excel_file"] = value; save_config(cfg)
+            dashboard_workbook_log("Configured workbook discovered", source="Manual Send", workbook=value)
+            self.refresh(reset_page=True)
 
 
 def manual_send():
@@ -1535,6 +1756,55 @@ def load_schedules():
 
 def save_schedules(items):
     path = app_paths()["schedules"]; path.parent.mkdir(parents=True, exist_ok=True); path.write_text(json.dumps(items, indent=2), encoding="utf-8")
+
+
+def configured_excel_workbooks(schedules=None, include_manual=True):
+    schedules = load_schedules() if schedules is None else schedules
+    paths = []
+    seen = set()
+
+    def add_workbook(value, source, schedule="", enabled=True):
+        if not enabled:
+            dashboard_workbook_log("Workbook skipped", source=source, schedule=schedule, reason="Schedule disabled")
+            return
+        value = str(value or "").strip()
+        if not value:
+            dashboard_workbook_log("Workbook skipped", source=source, schedule=schedule, reason="Empty workbook path")
+            return
+        workbook_path = Path(value)
+        normalized = str(workbook_path.resolve(strict=False)).casefold()
+        if normalized in seen:
+            dashboard_workbook_log("Duplicate workbook skipped", source=source, schedule=schedule, workbook=str(workbook_path), reason="Duplicate workbook path")
+            return
+        if not workbook_path.exists():
+            dashboard_workbook_log("Missing workbook skipped", source=source, schedule=schedule, workbook=str(workbook_path), reason="Workbook missing")
+            return
+        seen.add(normalized)
+        dashboard_workbook_log("Configured workbook discovered", source=source, schedule=schedule, workbook=str(workbook_path))
+        paths.append(workbook_path)
+
+    for item in schedules:
+        name = str(item.get("name") or item.get("id") or "")
+        add_workbook(item.get("excel_file"), "Schedule", schedule=name, enabled=item.get("enabled", True))
+
+    if include_manual:
+        cfg = load_config()
+        manual_excel_file = str(cfg.get("manual_excel_file") or "").strip()
+        if manual_excel_file:
+            add_workbook(manual_excel_file, "Manual Send")
+        data_dir = str(cfg.get("data_dir") or "").strip()
+        if data_dir:
+            add_workbook(Path(data_dir) / "mail_list.xlsx", "Manual Send")
+    return paths
+
+
+def configured_dashboard_workbooks(schedules=None):
+    return configured_excel_workbooks(schedules=schedules, include_manual=False)
+
+
+def default_manual_excel_file():
+    workbooks = configured_excel_workbooks()
+    return str(workbooks[0]) if workbooks else ""
 
 
 def schedule_task_name(item):
@@ -1855,13 +2125,223 @@ class DatabaseReportsWindow:
     def __init__(self, parent):
         self.root = tk.Toplevel(parent)
         self.root.title("Reports (Database)")
-        self.root.geometry("520x220")
-        self.root.resizable(False, False)
-        frame = ttk.Frame(self.root, padding=24)
+        self.root.geometry("1180x680")
+        self.root.minsize(1000, 560)
+        self.page = 1
+        self.page_size = 20
+        self.total_pages = 1
+        self.filter_vars = {key: tk.StringVar(value="All") for key in REPORT_FILTER_KEYS}
+        self.filter_boxes = {}
+        self.busy_count = 0
+
+        frame = ttk.Frame(self.root, padding=16)
         frame.pack(fill="both", expand=True)
-        ttk.Label(frame, text="Reports (Database)", font=("Segoe UI", 17, "bold")).pack(anchor="w", pady=(0, 18))
-        ttk.Label(frame, text="Database reporting will be available in a future version.", wraplength=440).pack(anchor="w")
-        ttk.Button(frame, text="Close", command=self.root.destroy).pack(anchor="e", pady=(28, 0))
+        ttk.Label(frame, text="Reports (Database)", font=("Segoe UI", 17, "bold")).pack(anchor="w", pady=(0, 12))
+
+        filters = ttk.LabelFrame(frame, text="Filters", padding=10)
+        filters.pack(fill="x")
+        filter_specs = (
+            ("sender_email", "Sender Mail", 28),
+            ("project_name", "Project", 24),
+            ("is_reply", "Is Reply", 10),
+            ("is_bounce", "Is Bounce", 10),
+            ("is_open", "Is Open", 10),
+            ("is_click", "Is Click", 10),
+            ("is_download", "Is Download", 12),
+        )
+        for index, (key, label, width) in enumerate(filter_specs):
+            ttk.Label(filters, text=label).grid(row=0, column=index, sticky="w", padx=(0, 6))
+            box = ttk.Combobox(filters, textvariable=self.filter_vars[key], values=("All",), state="readonly", width=width)
+            box.grid(row=1, column=index, sticky="ew", padx=(0, 8), pady=(2, 8))
+            self.filter_boxes[key] = box
+        buttons = ttk.Frame(filters)
+        buttons.grid(row=1, column=len(filter_specs), sticky="e", padx=(4, 0))
+        self.search_button = ttk.Button(buttons, text="Search", command=self.search)
+        self.search_button.pack(side="left", padx=(0, 6))
+        self.reset_button = ttk.Button(buttons, text="Reset", command=self.reset)
+        self.reset_button.pack(side="left", padx=(0, 6))
+        self.download_button = ttk.Button(buttons, text="Download Excel", command=self.download_excel)
+        self.download_button.pack(side="left")
+
+        self.status = tk.StringVar(value="Loading reports…")
+        status_bar = ttk.Frame(frame)
+        status_bar.pack(fill="x", pady=(10, 6))
+        ttk.Label(status_bar, textvariable=self.status).pack(side="left")
+        self.progress = ttk.Progressbar(status_bar, mode="indeterminate", length=180)
+        self.progress.pack(side="right")
+
+        columns = ("sender", "receiver", "project", "send_date", "open", "click", "download", "reply", "bounce")
+        self.tree = ttk.Treeview(frame, columns=columns, show="headings", height=18)
+        headings = (
+            ("sender", "Sender Mail", 190),
+            ("receiver", "Receiver Mail", 190),
+            ("project", "Project", 160),
+            ("send_date", "Send Date", 150),
+            ("open", "Open Count", 90),
+            ("click", "Click Count", 90),
+            ("download", "Download Count", 110),
+            ("reply", "Reply Count", 90),
+            ("bounce", "Bounce", 70),
+        )
+        for key, label, width in headings:
+            self.tree.heading(key, text=label)
+            self.tree.column(key, width=width, anchor="center" if key in {"open", "click", "download", "reply", "bounce"} else "w")
+        self.tree.pack(fill="both", expand=True)
+
+        paging = ttk.Frame(frame)
+        paging.pack(fill="x", pady=(10, 0))
+        self.prev_button = ttk.Button(paging, text="<< Prev", command=lambda: self.goto_page(self.page - 1))
+        self.prev_button.pack(side="left")
+        self.page_buttons = ttk.Frame(paging)
+        self.page_buttons.pack(side="left", padx=8)
+        self.next_button = ttk.Button(paging, text="Next >>", command=lambda: self.goto_page(self.page + 1))
+        self.next_button.pack(side="left")
+        ttk.Button(paging, text="Close", command=self.root.destroy).pack(side="right")
+
+        self.load_filter_options()
+        self.load_page(1)
+
+    def current_filters(self):
+        return {key: variable.get() for key, variable in self.filter_vars.items() if variable.get() != "All"}
+
+    def set_busy(self, busy, text=None):
+        if busy:
+            self.busy_count += 1
+            if text:
+                self.status.set(text)
+            self.progress.start(10)
+            for button in (self.search_button, self.reset_button, self.download_button, self.prev_button, self.next_button):
+                button.configure(state="disabled")
+        else:
+            self.busy_count = max(0, self.busy_count - 1)
+            if self.busy_count == 0:
+                self.progress.stop()
+                for button in (self.search_button, self.reset_button, self.download_button):
+                    button.configure(state="normal")
+                self.render_pagination()
+
+    def load_filter_options(self):
+        self.set_busy(True, "Loading filter options…")
+        def worker():
+            try:
+                payload = fetch_report_filter_options()
+                self.root.after(0, self.filter_options_loaded, payload)
+            except Exception as exc:
+                self.root.after(0, self.operation_failed, "Filter options", str(exc))
+        threading.Thread(target=worker, daemon=True).start()
+
+    def filter_options_loaded(self, payload):
+        self.filter_boxes["sender_email"].configure(values=report_option_values(payload, "sender_emails", "sender_mail", "sender_mails", "sender_email"))
+        self.filter_boxes["project_name"].configure(values=report_option_values(payload, "projects", "project_names", "project_name"))
+        for key in ("is_reply", "is_bounce", "is_open", "is_click", "is_download"):
+            self.filter_boxes[key].configure(values=("All", "Yes", "No"))
+        self.set_busy(False)
+
+    def load_page(self, page):
+        self.set_busy(True, "Loading report data…")
+        filters = self.current_filters()
+        def worker():
+            try:
+                payload = fetch_report_page(page, self.page_size, filters)
+                self.root.after(0, self.page_loaded, page, payload)
+            except Exception as exc:
+                self.root.after(0, self.operation_failed, "Report load", str(exc))
+        threading.Thread(target=worker, daemon=True).start()
+
+    def page_loaded(self, page, payload):
+        records = report_list_from_payload(payload)
+        total = report_total_from_payload(payload, len(records))
+        self.page = max(1, int(page or 1))
+        if isinstance(payload, dict) and payload.get("page"):
+            try:
+                self.page = int(payload.get("page"))
+            except (TypeError, ValueError):
+                pass
+        self.total_pages = max(1, (total + self.page_size - 1) // self.page_size)
+        if isinstance(payload, dict) and payload.get("total_pages"):
+            try:
+                self.total_pages = max(1, int(payload.get("total_pages")))
+            except (TypeError, ValueError):
+                pass
+        for item in self.tree.get_children():
+            self.tree.delete(item)
+        for record in records:
+            self.tree.insert("", "end", values=(
+                report_record_value(record, "sender_mail", "sender_email"),
+                report_record_value(record, "receiver_email", "receiver_mail", "recipient_mail", "recipient_email"),
+                report_record_value(record, "project", "project_name"),
+                report_record_value(record, "send_date", "sent_time", "sent_date", "created_at"),
+                report_record_value(record, "open_count", "opencount") or 0,
+                report_record_value(record, "click_count", "clickcount") or 0,
+                report_record_value(record, "download_count", "downloadcount") or 0,
+                report_record_value(record, "reply_count", "replycount") or 0,
+                report_yes_no(report_record_value(record, "is_bounce", "bounce")),
+            ))
+        self.status.set(f"Loaded {len(records)} row(s). Page {self.page} of {self.total_pages}.")
+        self.set_busy(False)
+
+    def render_pagination(self):
+        for child in self.page_buttons.winfo_children():
+            child.destroy()
+        self.prev_button.configure(state="disabled" if self.page <= 1 or self.busy_count else "normal")
+        self.next_button.configure(state="disabled" if self.page >= self.total_pages or self.busy_count else "normal")
+        pages = self.visible_pages()
+        last = None
+        for number in pages:
+            if last is not None and number > last + 1:
+                ttk.Label(self.page_buttons, text="...").pack(side="left", padx=2)
+            button = ttk.Button(self.page_buttons, text=str(number), width=4, command=lambda value=number: self.goto_page(value))
+            button.configure(state="disabled" if number == self.page else "normal")
+            button.pack(side="left", padx=2)
+            last = number
+
+    def visible_pages(self):
+        if self.total_pages <= 7:
+            return list(range(1, self.total_pages + 1))
+        pages = {1, self.total_pages, self.page - 1, self.page, self.page + 1}
+        return [page for page in sorted(pages) if 1 <= page <= self.total_pages]
+
+    def goto_page(self, page):
+        try:
+            page = int(page)
+        except (TypeError, ValueError):
+            return
+        page = max(1, min(self.total_pages, page))
+        if page != self.page:
+            self.load_page(page)
+
+    def search(self):
+        self.load_page(1)
+
+    def reset(self):
+        for variable in self.filter_vars.values():
+            variable.set("All")
+        self.load_page(1)
+
+    def download_excel(self):
+        path = filedialog.asksaveasfilename(parent=self.root, title="Save report export", defaultextension=".xlsx", filetypes=[("Excel files", "*.xlsx")])
+        if not path:
+            return
+        self.set_busy(True, "Downloading report export…")
+        filters = self.current_filters()
+        def worker():
+            try:
+                content = download_report_export(filters)
+                Path(path).write_bytes(content)
+                self.root.after(0, self.download_complete, path)
+            except Exception as exc:
+                self.root.after(0, self.operation_failed, "Download Excel", str(exc))
+        threading.Thread(target=worker, daemon=True).start()
+
+    def download_complete(self, path):
+        self.status.set(f"Downloaded report: {path}")
+        self.set_busy(False)
+        messagebox.showinfo(APP_NAME, f"Report downloaded successfully:\n\n{path}", parent=self.root)
+
+    def operation_failed(self, operation, error):
+        self.set_busy(False)
+        self.status.set(f"{operation} failed: {error}")
+        messagebox.showerror(APP_NAME, f"{operation} failed:\n\n{error}", parent=self.root)
 
 
 class TrackingSynchronizationWindow:
@@ -1932,6 +2412,8 @@ class TrackingSynchronizationWindow:
         text = ("Synchronization Complete\n\n"
                 f"Records Downloaded: {result['records_downloaded']}\n"
                 f"Rows Updated: {result['rows_updated']}\n"
+                f"Replies Detected: {result.get('reply_detected', 0)}\n"
+                f"Replies Registered: {result.get('reply_registered', 0)}\n"
                 f"Bounces Detected: {result.get('bounce_detected', 0)}\n"
                 f"Bounces Registered: {result.get('bounce_registered', 0)}\n"
                 f"Bounce Rows Updated: {result.get('bounce_rows_updated', 0)}\n"
@@ -1953,10 +2435,24 @@ class EmailAutomationApp:
         self.root=tk.Tk();self.root.title("Email Automation");self.root.geometry("1120x680");self.root.minsize(900,580)
         sidebar=tk.Frame(self.root,bg="#16324f",width=210);sidebar.pack(side="left",fill="y");sidebar.pack_propagate(False)
         tk.Label(sidebar,text="Email Automation",bg="#16324f",fg="white",font=("Segoe UI",16,"bold"),pady=24).pack(fill="x")
-        actions=(("Dashboard",self.refresh),("Send Mail Now",lambda:SenderWindow(self.root)),("Daily Scheduling",lambda:MultiScheduleWindow(self.root)),("Mail Account Setup",lambda:AccountWindow(self.root)),("Tracking Synchronization",lambda:TrackingSynchronizationWindow(self.root,self.schedule_tracking_check,self.record_tracking_sync_run)),("Reports (Database)",lambda:DatabaseReportsWindow(self.root)),("Settings",lambda:SettingsWindow(self.root)),("Exit",self.root.destroy))
+        actions=(("Dashboard",self.refresh),("Send Mail Now",lambda:SenderWindow(self.root)),("Daily Scheduling",lambda:MultiScheduleWindow(self.root)),("Mail Account Setup",lambda:AccountWindow(self.root)),("Tracking Synchronization",lambda:TrackingSynchronizationWindow(self.root,self.schedule_tracking_check,self.refresh_dashboard_after_sync)),("Reports (Database)",lambda:DatabaseReportsWindow(self.root)),("Settings",lambda:SettingsWindow(self.root)),("Exit",self.root.destroy))
         for text,cmd in actions:tk.Button(sidebar,text=text,command=cmd,bg="#16324f",fg="white",activebackground="#285b87",activeforeground="white",relief="flat",anchor="w",padx=22,pady=11,font=("Segoe UI",10)).pack(fill="x")
         tk.Label(sidebar,text=f"Build:\n{BUILD_TIMESTAMP_UTC} UTC",bg="#16324f",fg="#b9cfe3",font=("Segoe UI",8),justify="left",padx=22,pady=12).pack(side="bottom",fill="x",anchor="w")
-        self.main=ttk.Frame(self.root,padding=22);self.main.pack(side="left",fill="both",expand=True);self.sync_running=False;self.tracking_check_job=None;self.tracking_debug_last_run="";self.reply_check_running=False;self.reply_last_run=0.0;self.dashboard_page=1;self.dashboard_sort_key="sender";self.dashboard_sort_reverse=False;self.dashboard_search=tk.StringVar();self.refresh();self.tracking_check_job=self.root.after(1500,self.check_tracking_synchronization);self.root.after(5000,self.check_automatic_replies)
+        self.main=ttk.Frame(self.root,padding=22);self.main.pack(side="left",fill="both",expand=True);self.sync_running=False;self.tracking_check_job=None;self.tracking_debug_last_run="";self.reply_check_running=False;self.reply_last_run=0.0;self.dashboard_statistics=None;self.dashboard_page=1;self.dashboard_sort_key="sender";self.dashboard_sort_reverse=False;self.dashboard_search=tk.StringVar();self.refresh_dashboard_statistics("Application Startup");self.refresh();self.tracking_check_job=self.root.after(1500,self.check_tracking_synchronization);self.root.after(5000,self.check_automatic_replies)
+
+    def refresh_dashboard_statistics(self, reason):
+        try:
+            self.dashboard_statistics = fetch_dashboard_statistics()
+            dashboard_api_log("Dashboard Statistics Updated", reason=reason)
+            return True
+        except Exception as exc:
+            dashboard_api_log("Dashboard Statistics Error", reason=reason, error=str(exc))
+            return False
+
+    def refresh_dashboard_after_sync(self):
+        self.record_tracking_sync_run()
+        self.refresh_dashboard_statistics("Synchronization Completed")
+        self.refresh()
 
     def record_reply_check_run(self): self.reply_last_run = time.monotonic()
 
@@ -2002,12 +2498,16 @@ class EmailAutomationApp:
                         updated = load_config(); updated["tracking_last_sync_time"] = result["last_sync_time"]; save_config(updated)
                     else:
                         self.record_tracking_sync_run()
+                    self.root.after(0, self.refresh_dashboard_after_scheduled_sync)
                 except Exception:
                     pass
                 finally:
                     self.sync_running = False
             threading.Thread(target=worker, daemon=True).start()
         self.tracking_check_job = self.root.after(60000, self.check_tracking_synchronization)
+    def refresh_dashboard_after_scheduled_sync(self):
+        self.refresh_dashboard_statistics("Scheduled Synchronization Completed")
+        self.refresh()
     def dashboard_sort_by(self,key):
         if self.dashboard_sort_key==key:self.dashboard_sort_reverse=not self.dashboard_sort_reverse
         else:self.dashboard_sort_key=key;self.dashboard_sort_reverse=False
@@ -2021,9 +2521,8 @@ class EmailAutomationApp:
     def refresh(self):
         for child in self.main.winfo_children():child.destroy()
         ttk.Label(self.main,text="Dashboard",font=("Segoe UI",20,"bold")).pack(anchor="w")
-        accounts=account_service().list_accounts();summary=dashboard_excel_summary(page=self.dashboard_page,page_size=PAGE_SIZE,search=self.dashboard_search.get(),sort_key=self.dashboard_sort_key,sort_reverse=self.dashboard_sort_reverse);counts=summary["counts"];enabled=sum(1 for a in accounts if a.get("enabled",True));today_sent=summary["today_sent"];today_failed=summary["today_failed"];weekly_sent=summary["weekly_sent"];monthly_sent=summary["monthly_sent"]
-        total_done=counts["sent"]+counts["failed"];success=(counts["sent"]/total_done*100) if total_done else 0
-        metrics=(("Total Gmail Accounts",len(accounts)),("Enabled Gmail Accounts",enabled),("Disabled Gmail Accounts",len(accounts)-enabled),("Grand Total Emails",counts["total"]),("Pending Emails",counts["pending"]),("Sent Emails",counts["sent"]),("Failed Emails",counts["failed"]),("Today's Sent",today_sent),("Today's Failed",today_failed),("Weekly Sent",weekly_sent),("Monthly Sent",monthly_sent),("Success Rate",f"{success:.1f}%"),("Failure Rate",f"{100-success:.1f}%"))
+        accounts=account_service().list_accounts();summary=dashboard_excel_summary(page=self.dashboard_page,page_size=PAGE_SIZE,search=self.dashboard_search.get(),sort_key=self.dashboard_sort_key,sort_reverse=self.dashboard_sort_reverse);counts=summary["counts"];enabled=sum(1 for a in accounts if a.get("enabled",True));today_failed=summary["today_failed"];stats=self.dashboard_statistics
+        metrics=(("Total Gmail Accounts",len(accounts)),("Enabled Gmail Accounts",enabled),("Disabled Gmail Accounts",len(accounts)-enabled),("Grand Total Mail",counts["total"]),("Pending Emails",counts["pending"]),("Total Sent",dashboard_value(stats,"total_sent")),("Failed Emails",counts["failed"]),("Total Open",dashboard_value(stats,"total_open_by_mail")),("Total Click",dashboard_value(stats,"total_click_by_mail")),("Total Download",dashboard_value(stats,"total_download_by_mail")),("Total Reply",dashboard_value(stats,"total_reply_by_mail")),("Total Bounce",dashboard_value(stats,"total_bounce")),("Today's Failed",today_failed),("Weekly Sent",dashboard_value(stats,"weekly_sent")),("Monthly Sent",dashboard_value(stats,"monthly_sent")),("Success Rate",dashboard_rate_value(stats,"success_rate")),("Failure Rate",dashboard_rate_value(stats,"failure_rate")))
         cards=ttk.Frame(self.main);cards.pack(fill="x",pady=18)
         for i,(label,value) in enumerate(metrics):
             box=ttk.LabelFrame(cards,text=label,padding=12);box.grid(row=i//4,column=i%4,sticky="nsew",padx=5,pady=5);ttk.Label(box,text=str(value),font=("Segoe UI",16,"bold")).pack();cards.columnconfigure(i%4,weight=1)

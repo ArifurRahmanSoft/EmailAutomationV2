@@ -21,6 +21,17 @@ def reply_message(message_id="<reply-1@example.com>", in_reply_to="<original@exa
     return message
 
 
+def bounce_message_with_reply_headers():
+    message = EmailMessage()
+    message["From"] = "Mail Delivery Subsystem <mailer-daemon@googlemail.com>"
+    message["Subject"] = "Delivery Status Notification (Failure)"
+    message["Message-ID"] = "<bounce-message@example.com>"
+    message["In-Reply-To"] = "<original@example.com>"
+    message["References"] = "<original@example.com>"
+    message.set_content("Delivery failed.")
+    return message
+
+
 class FakeIMAP:
     def __init__(self, messages):
         self.messages = messages
@@ -118,6 +129,19 @@ class ReplyTrackingTests(unittest.TestCase):
 
         self.assertEqual(result["detected"], 1)
         self.assertEqual(result["registered"], 0)
+        self.assertEqual(client.seen, [])
+
+    def test_bounce_email_with_reply_headers_is_not_registered_as_reply(self):
+        client = FakeIMAP([bounce_message_with_reply_headers().as_bytes()])
+        posts = []
+        service = ReplyTrackingService("https://server.test", None, imap_ssl_factory=lambda *_: client, http_post=lambda url, body: posts.append((url, body)))
+
+        result = service.check_account(self.config())
+
+        self.assertEqual(result["detected"], 0)
+        self.assertEqual(result["registered"], 0)
+        self.assertEqual(result["skipped"], 1)
+        self.assertEqual(posts, [])
         self.assertEqual(client.seen, [])
 
 
